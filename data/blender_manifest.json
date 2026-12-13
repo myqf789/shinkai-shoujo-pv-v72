@@ -1,0 +1,62 @@
+{
+  "engine": "BLENDER_EEVEE",
+  "res": "1920x1080",
+  "fps": 30,
+  "samples": 2,
+  "clips": {
+    "b01": {
+      "dir": "b01",
+      "title": "Cathedral Colonnade & Caustics",
+      "fps": 60,
+      "frames": 270,
+      "duration_s": 4.5,
+      "render_s": 500.0,
+      "spf": 1.852
+    },
+    "b02": {
+      "dir": "b02",
+      "title": "Crystal Prism & Orbital Tunnel",
+      "fps": 60,
+      "frames": 270,
+      "duration_s": 4.5,
+      "render_s": 417.01,
+      "spf": 1.544
+    },
+    "b03": {
+      "dir": "b03",
+      "title": "3D Anime-Art Glass Monoliths",
+      "fps": 60,
+      "frames": 270,
+      "duration_s": 4.5,
+      "render_s": 445.16,
+      "spf": 1.649
+    },
+    "b04": {
+      "dir": "b04",
+      "title": "Obsidian Shatter & Light Fissure",
+      "fps": 60,
+      "frames": 240,
+      "duration_s": 4.0,
+      "render_s": 281.7,
+      "spf": 1.174
+    },
+    "b05": {
+      "dir": "b05",
+      "title": "Moonlit Waves & Teardrop Bubbles",
+      "fps": 60,
+      "frames": 240,
+      "duration_s": 4.0,
+      "render_s": 398.12,
+      "spf": 3.318
+    },
+    "b06": {
+      "dir": "b06",
+      "title": "Dawn Ascension & Sunrise Horizon",
+      "fps": 30,
+      "frames": 150,
+      "duration_s": 5.0,
+      "render_s": 155.49,
+      "spf": 2.073
+    }
+  }
+}

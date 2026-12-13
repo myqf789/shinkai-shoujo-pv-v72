@@ -1,0 +1,7724 @@
+{
+  "track": {
+    "title": "【初音ミク】 深海少女 【オリジナル】",
+    "artist": "ゆうゆP",
+    "url": "https://www.nicovideo.jp/watch/sm11956364",
+    "songle_code": "ab13c916",
+    "duration_s": 217.9889,
+    "bpm": 136,
+    "aligned_chars": 511,
+    "null_timestamps": 0
+  },
+  "phrases": [
+    {
+      "id": 0,
+      "jp": "悲しみの海に沈んだ私目を開けるのも億劫",
+      "zh": "沉入悲伤之海的我　连睁开双眼都觉得疲倦",
+      "splits": [
+        10
+      ],
+      "layout": "vertical_right",
+      "accent": "#9fe8ff",
+      "start": 1.07,
+      "end": 7.69,
+      "chars": [
+        {
+          "c": "悲",
+          "script": "kanji",
+          "start": 1.07,
+          "end": 1.39,
+          "line": 0
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 1.39,
+          "end": 1.68,
+          "line": 0
+        },
+        {
+          "c": "み",
+          "script": "hiragana",
+          "start": 1.68,
+          "end": 1.89,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 1.89,
+          "end": 2.02,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 2.02,
+          "end": 2.81,
+          "line": 0
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 2.81,
+          "end": 2.98,
+          "line": 0
+        },
+        {
+          "c": "沈",
+          "script": "kanji",
+          "start": 2.98,
+          "end": 3.49,
+          "line": 0
+        },
+        {
+          "c": "ん",
+          "script": "hiragana",
+          "start": 3.49,
+          "end": 3.69,
+          "line": 0
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 3.69,
+          "end": 3.84,
+          "line": 0
+        },
+        {
+          "c": "私",
+          "script": "kanji",
+          "start": 3.84,
+          "end": 4.71,
+          "line": 0
+        },
+        {
+          "c": "目",
+          "script": "kanji",
+          "start": 4.71,
+          "end": 4.97,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 4.97,
+          "end": 5.55,
+          "line": 1
+        },
+        {
+          "c": "開",
+          "script": "kanji",
+          "start": 5.55,
+          "end": 5.86,
+          "line": 1
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 5.86,
+          "end": 6.07,
+          "line": 1
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 6.07,
+          "end": 6.28,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 6.28,
+          "end": 6.49,
+          "line": 1
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 6.49,
+          "end": 6.67,
+          "line": 1
+        },
+        {
+          "c": "億",
+          "script": "kanji",
+          "start": 6.67,
+          "end": 7.0,
+          "line": 1
+        },
+        {
+          "c": "劫",
+          "script": "kanji",
+          "start": 7.0,
+          "end": 7.69,
+          "line": 1
+        }
+      ],
+      "vis_start": 0.93,
+      "vis_end": 7.8825
+    },
+    {
+      "id": 1,
+      "jp": "このままどこまでも堕ちて行き誰にも見つけられないのかな",
+      "zh": "就这样无止境地坠落下去　再也不会被任何人寻见吗",
+      "splits": [
+        14
+      ],
+      "layout": "diagonal_sweep",
+      "accent": "#7dd3fc",
+      "start": 8.04,
+      "end": 15.1,
+      "chars": [
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 8.04,
+          "end": 8.24,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 8.24,
+          "end": 8.48,
+          "line": 0
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 8.48,
+          "end": 8.7,
+          "line": 0
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 8.7,
+          "end": 8.92,
+          "line": 0
+        },
+        {
+          "c": "ど",
+          "script": "hiragana",
+          "start": 8.92,
+          "end": 9.14,
+          "line": 0
+        },
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 9.14,
+          "end": 9.35,
+          "line": 0
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 9.35,
+          "end": 9.77,
+          "line": 0
+        },
+        {
+          "c": "で",
+          "script": "hiragana",
+          "start": 9.77,
+          "end": 10.05,
+          "line": 0
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 10.05,
+          "end": 10.12,
+          "line": 0
+        },
+        {
+          "c": "堕",
+          "script": "kanji",
+          "start": 10.12,
+          "end": 10.41,
+          "line": 0
+        },
+        {
+          "c": "ち",
+          "script": "hiragana",
+          "start": 10.41,
+          "end": 10.71,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 10.71,
+          "end": 10.87,
+          "line": 0
+        },
+        {
+          "c": "行",
+          "script": "kanji",
+          "start": 10.87,
+          "end": 11.03,
+          "line": 0
+        },
+        {
+          "c": "き",
+          "script": "hiragana",
+          "start": 11.03,
+          "end": 11.33,
+          "line": 0
+        },
+        {
+          "c": "誰",
+          "script": "kanji",
+          "start": 11.78,
+          "end": 12.0,
+          "line": 1
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 12.0,
+          "end": 12.19,
+          "line": 1
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 12.19,
+          "end": 12.57,
+          "line": 1
+        },
+        {
+          "c": "見",
+          "script": "kanji",
+          "start": 12.57,
+          "end": 12.76,
+          "line": 1
+        },
+        {
+          "c": "つ",
+          "script": "hiragana",
+          "start": 12.76,
+          "end": 12.89,
+          "line": 1
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 12.89,
+          "end": 13.1,
+          "line": 1
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 13.1,
+          "end": 13.27,
+          "line": 1
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 13.27,
+          "end": 13.48,
+          "line": 1
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 13.48,
+          "end": 13.76,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 13.76,
+          "end": 14.18,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 14.18,
+          "end": 14.4,
+          "line": 1
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 14.4,
+          "end": 14.61,
+          "line": 1
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 14.61,
+          "end": 15.1,
+          "line": 1
+        }
+      ],
+      "vis_start": 7.9,
+      "vis_end": 15.23
+    },
+    {
+      "id": 2,
+      "jp": "どこへ向かい、何をすれば？ふと射し込む一筋の光",
+      "zh": "该去往何方、又该做些什么？　忽有一缕微光刺破幽暗",
+      "splits": [
+        13
+      ],
+      "layout": "left_editorial",
+      "accent": "#bae6fd",
+      "start": 15.27,
+      "end": 21.99,
+      "chars": [
+        {
+          "c": "ど",
+          "script": "hiragana",
+          "start": 15.27,
+          "end": 15.5,
+          "line": 0
+        },
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 15.5,
+          "end": 15.76,
+          "line": 0
+        },
+        {
+          "c": "へ",
+          "script": "hiragana",
+          "start": 15.76,
+          "end": 15.94,
+          "line": 0
+        },
+        {
+          "c": "向",
+          "script": "kanji",
+          "start": 15.94,
+          "end": 16.15,
+          "line": 0
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 16.15,
+          "end": 16.39,
+          "line": 0
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 16.39,
+          "end": 16.77,
+          "line": 0
+        },
+        {
+          "c": "、",
+          "script": "punct",
+          "start": 16.77,
+          "end": 16.77,
+          "line": 0
+        },
+        {
+          "c": "何",
+          "script": "kanji",
+          "start": 16.77,
+          "end": 17.5,
+          "line": 0
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 17.5,
+          "end": 17.61,
+          "line": 0
+        },
+        {
+          "c": "す",
+          "script": "hiragana",
+          "start": 17.61,
+          "end": 17.88,
+          "line": 0
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 17.88,
+          "end": 18.12,
+          "line": 0
+        },
+        {
+          "c": "ば",
+          "script": "hiragana",
+          "start": 18.12,
+          "end": 18.77,
+          "line": 0
+        },
+        {
+          "c": "？",
+          "script": "punct",
+          "start": 18.77,
+          "end": 18.77,
+          "line": 0
+        },
+        {
+          "c": "ふ",
+          "script": "hiragana",
+          "start": 18.77,
+          "end": 19.01,
+          "line": 1
+        },
+        {
+          "c": "と",
+          "script": "hiragana",
+          "start": 19.01,
+          "end": 19.39,
+          "line": 1
+        },
+        {
+          "c": "射",
+          "script": "kanji",
+          "start": 19.39,
+          "end": 19.52,
+          "line": 1
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 19.52,
+          "end": 19.88,
+          "line": 1
+        },
+        {
+          "c": "込",
+          "script": "kanji",
+          "start": 19.88,
+          "end": 20.08,
+          "line": 1
+        },
+        {
+          "c": "む",
+          "script": "hiragana",
+          "start": 20.08,
+          "end": 20.19,
+          "line": 1
+        },
+        {
+          "c": "一",
+          "script": "kanji",
+          "start": 20.19,
+          "end": 20.48,
+          "line": 1
+        },
+        {
+          "c": "筋",
+          "script": "kanji",
+          "start": 20.48,
+          "end": 20.96,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 20.96,
+          "end": 21.16,
+          "line": 1
+        },
+        {
+          "c": "光",
+          "script": "kanji",
+          "start": 21.16,
+          "end": 21.99,
+          "line": 1
+        }
+      ],
+      "vis_start": 15.13,
+      "vis_end": 22.04
+    },
+    {
+      "id": 3,
+      "jp": "手を伸ばせば届きそうだけど波に さらわれて見失った",
+      "zh": "仿佛只要伸手就能触及　却被海浪卷走、消逝在视线尽头",
+      "splits": [
+        13
+      ],
+      "layout": "staggered_dual",
+      "accent": "#a5f3fc",
+      "start": 22.08,
+      "end": 29.16,
+      "chars": [
+        {
+          "c": "手",
+          "script": "kanji",
+          "start": 22.08,
+          "end": 22.3,
+          "line": 0
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 22.3,
+          "end": 22.48,
+          "line": 0
+        },
+        {
+          "c": "伸",
+          "script": "kanji",
+          "start": 22.48,
+          "end": 22.7,
+          "line": 0
+        },
+        {
+          "c": "ば",
+          "script": "hiragana",
+          "start": 22.7,
+          "end": 22.9,
+          "line": 0
+        },
+        {
+          "c": "せ",
+          "script": "hiragana",
+          "start": 22.9,
+          "end": 23.16,
+          "line": 0
+        },
+        {
+          "c": "ば",
+          "script": "hiragana",
+          "start": 23.16,
+          "end": 23.39,
+          "line": 0
+        },
+        {
+          "c": "届",
+          "script": "kanji",
+          "start": 23.39,
+          "end": 24.01,
+          "line": 0
+        },
+        {
+          "c": "き",
+          "script": "hiragana",
+          "start": 24.01,
+          "end": 24.2,
+          "line": 0
+        },
+        {
+          "c": "そ",
+          "script": "hiragana",
+          "start": 24.2,
+          "end": 24.45,
+          "line": 0
+        },
+        {
+          "c": "う",
+          "script": "hiragana",
+          "start": 24.45,
+          "end": 24.7,
+          "line": 0
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 24.7,
+          "end": 24.92,
+          "line": 0
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 24.92,
+          "end": 25.16,
+          "line": 0
+        },
+        {
+          "c": "ど",
+          "script": "hiragana",
+          "start": 25.16,
+          "end": 25.46,
+          "line": 0
+        },
+        {
+          "c": "波",
+          "script": "kanji",
+          "start": 25.72,
+          "end": 26.03,
+          "line": 1
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 26.03,
+          "end": 26.17,
+          "line": 1
+        },
+        {
+          "c": " ",
+          "script": "space",
+          "start": 26.17,
+          "end": 26.17,
+          "line": 1
+        },
+        {
+          "c": "さ",
+          "script": "hiragana",
+          "start": 26.17,
+          "end": 26.43,
+          "line": 1
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 26.43,
+          "end": 26.61,
+          "line": 1
+        },
+        {
+          "c": "わ",
+          "script": "hiragana",
+          "start": 26.61,
+          "end": 26.91,
+          "line": 1
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 26.91,
+          "end": 27.12,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 27.12,
+          "end": 27.27,
+          "line": 1
+        },
+        {
+          "c": "見",
+          "script": "kanji",
+          "start": 27.27,
+          "end": 27.68,
+          "line": 1
+        },
+        {
+          "c": "失",
+          "script": "kanji",
+          "start": 27.68,
+          "end": 28.64,
+          "line": 1
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 28.64,
+          "end": 28.68,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 28.68,
+          "end": 29.16,
+          "line": 1
+        }
+      ],
+      "vis_start": 21.94,
+      "vis_end": 29.29
+    },
+    {
+      "id": 4,
+      "jp": "あれは一体なんだったのかなあたたかくて眩しかったの",
+      "zh": "那一束光究竟是什么呢　竟如此温暖又如此耀眼",
+      "splits": [
+        13
+      ],
+      "layout": "vertical_left",
+      "accent": "#cffafe",
+      "start": 29.33,
+      "end": 36.1,
+      "chars": [
+        {
+          "c": "あ",
+          "script": "hiragana",
+          "start": 29.33,
+          "end": 29.48,
+          "line": 0
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 29.48,
+          "end": 29.64,
+          "line": 0
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 29.64,
+          "end": 29.86,
+          "line": 0
+        },
+        {
+          "c": "一",
+          "script": "kanji",
+          "start": 29.86,
+          "end": 29.94,
+          "line": 0
+        },
+        {
+          "c": "体",
+          "script": "kanji",
+          "start": 29.94,
+          "end": 30.38,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 30.38,
+          "end": 30.64,
+          "line": 0
+        },
+        {
+          "c": "ん",
+          "script": "hiragana",
+          "start": 30.64,
+          "end": 30.86,
+          "line": 0
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 30.86,
+          "end": 31.26,
+          "line": 0
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 31.26,
+          "end": 31.29,
+          "line": 0
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 31.29,
+          "end": 31.71,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 31.71,
+          "end": 31.93,
+          "line": 0
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 31.93,
+          "end": 32.05,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 32.05,
+          "end": 32.62,
+          "line": 0
+        },
+        {
+          "c": "あ",
+          "script": "hiragana",
+          "start": 32.81,
+          "end": 33.02,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 33.02,
+          "end": 33.24,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 33.24,
+          "end": 33.46,
+          "line": 1
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 33.46,
+          "end": 33.67,
+          "line": 1
+        },
+        {
+          "c": "く",
+          "script": "hiragana",
+          "start": 33.67,
+          "end": 33.86,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 33.86,
+          "end": 34.29,
+          "line": 1
+        },
+        {
+          "c": "眩",
+          "script": "kanji",
+          "start": 34.29,
+          "end": 34.68,
+          "line": 1
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 34.68,
+          "end": 35.01,
+          "line": 1
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 35.01,
+          "end": 35.42,
+          "line": 1
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 35.42,
+          "end": 35.45,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 35.45,
+          "end": 35.61,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 35.61,
+          "end": 36.1,
+          "line": 1
+        }
+      ],
+      "vis_start": 29.19,
+      "vis_end": 36.12
+    },
+    {
+      "id": 5,
+      "jp": "無意識のカウンターイルミネーション嘘つきは誰？",
+      "zh": "无意识间的反向照明　撒谎的人究竟是谁？",
+      "splits": [
+        4,
+        17
+      ],
+      "layout": "katakana_kinetic",
+      "accent": "#67e8f9",
+      "start": 36.16,
+      "end": 42.76,
+      "chars": [
+        {
+          "c": "無",
+          "script": "kanji",
+          "start": 36.16,
+          "end": 36.55,
+          "line": 0
+        },
+        {
+          "c": "意",
+          "script": "kanji",
+          "start": 36.55,
+          "end": 36.59,
+          "line": 0
+        },
+        {
+          "c": "識",
+          "script": "kanji",
+          "start": 36.59,
+          "end": 37.16,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 37.16,
+          "end": 37.39,
+          "line": 0
+        },
+        {
+          "c": "カ",
+          "script": "katakana",
+          "start": 37.39,
+          "end": 37.53,
+          "line": 1
+        },
+        {
+          "c": "ウ",
+          "script": "katakana",
+          "start": 37.53,
+          "end": 37.67,
+          "line": 1
+        },
+        {
+          "c": "ン",
+          "script": "katakana",
+          "start": 37.67,
+          "end": 37.81,
+          "line": 1
+        },
+        {
+          "c": "タ",
+          "script": "katakana",
+          "start": 37.81,
+          "end": 37.95,
+          "line": 1
+        },
+        {
+          "c": "ー",
+          "script": "katakana",
+          "start": 37.95,
+          "end": 38.09,
+          "line": 1
+        },
+        {
+          "c": "イ",
+          "script": "katakana",
+          "start": 38.09,
+          "end": 38.283,
+          "line": 1
+        },
+        {
+          "c": "ル",
+          "script": "katakana",
+          "start": 38.283,
+          "end": 38.475,
+          "line": 1
+        },
+        {
+          "c": "ミ",
+          "script": "katakana",
+          "start": 38.475,
+          "end": 38.668,
+          "line": 1
+        },
+        {
+          "c": "ネ",
+          "script": "katakana",
+          "start": 38.668,
+          "end": 38.86,
+          "line": 1
+        },
+        {
+          "c": "ー",
+          "script": "katakana",
+          "start": 38.86,
+          "end": 39.053,
+          "line": 1
+        },
+        {
+          "c": "シ",
+          "script": "katakana",
+          "start": 39.053,
+          "end": 39.245,
+          "line": 1
+        },
+        {
+          "c": "ョ",
+          "script": "katakana",
+          "start": 39.245,
+          "end": 39.438,
+          "line": 1
+        },
+        {
+          "c": "ン",
+          "script": "katakana",
+          "start": 39.438,
+          "end": 39.63,
+          "line": 1
+        },
+        {
+          "c": "嘘",
+          "script": "kanji",
+          "start": 39.74,
+          "end": 40.49,
+          "line": 2
+        },
+        {
+          "c": "つ",
+          "script": "hiragana",
+          "start": 40.49,
+          "end": 40.68,
+          "line": 2
+        },
+        {
+          "c": "き",
+          "script": "hiragana",
+          "start": 40.68,
+          "end": 41.13,
+          "line": 2
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 41.13,
+          "end": 41.34,
+          "line": 2
+        },
+        {
+          "c": "誰",
+          "script": "kanji",
+          "start": 41.34,
+          "end": 42.76,
+          "line": 2
+        },
+        {
+          "c": "？",
+          "script": "punct",
+          "start": 42.76,
+          "end": 42.76,
+          "line": 2
+        }
+      ],
+      "vis_start": 36.02,
+      "vis_end": 43.0845
+    },
+    {
+      "id": 6,
+      "jp": "深海少女まだまだ沈む暗闇の彼方へ閉じこもる",
+      "zh": "深海少女　仍在不断下沉　将自己囚禁在黑暗彼方",
+      "splits": [
+        4,
+        10
+      ],
+      "layout": "chorus_hero",
+      "accent": "#5eead4",
+      "start": 43.35,
+      "end": 49.93,
+      "chars": [
+        {
+          "c": "深",
+          "script": "kanji",
+          "start": 43.35,
+          "end": 43.77,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 43.77,
+          "end": 43.9,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 43.9,
+          "end": 44.37,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 44.37,
+          "end": 44.67,
+          "line": 0
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 44.81,
+          "end": 45.08,
+          "line": 1
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 45.08,
+          "end": 45.21,
+          "line": 1
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 45.21,
+          "end": 45.51,
+          "line": 1
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 45.51,
+          "end": 45.61,
+          "line": 1
+        },
+        {
+          "c": "沈",
+          "script": "kanji",
+          "start": 45.61,
+          "end": 46.62,
+          "line": 1
+        },
+        {
+          "c": "む",
+          "script": "hiragana",
+          "start": 46.62,
+          "end": 46.96,
+          "line": 1
+        },
+        {
+          "c": "暗",
+          "script": "kanji",
+          "start": 46.96,
+          "end": 47.33,
+          "line": 2
+        },
+        {
+          "c": "闇",
+          "script": "kanji",
+          "start": 47.33,
+          "end": 47.68,
+          "line": 2
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 47.68,
+          "end": 47.91,
+          "line": 2
+        },
+        {
+          "c": "彼",
+          "script": "kanji",
+          "start": 47.91,
+          "end": 48.15,
+          "line": 2
+        },
+        {
+          "c": "方",
+          "script": "kanji",
+          "start": 48.15,
+          "end": 48.68,
+          "line": 2
+        },
+        {
+          "c": "へ",
+          "script": "hiragana",
+          "start": 48.68,
+          "end": 48.81,
+          "line": 2
+        },
+        {
+          "c": "閉",
+          "script": "kanji",
+          "start": 48.81,
+          "end": 49.0,
+          "line": 2
+        },
+        {
+          "c": "じ",
+          "script": "hiragana",
+          "start": 49.0,
+          "end": 49.24,
+          "line": 2
+        },
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 49.24,
+          "end": 49.4,
+          "line": 2
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 49.4,
+          "end": 49.64,
+          "line": 2
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 49.64,
+          "end": 49.93,
+          "line": 2
+        }
+      ],
+      "vis_start": 43.21,
+      "vis_end": 50.15
+    },
+    {
+      "id": 7,
+      "jp": "深海少女だけど知りたい心惹かれるあの人を見つけたから",
+      "zh": "深海少女　却渴望知晓　因为我已寻见令心弦颤动的那个人",
+      "splits": [
+        4,
+        11
+      ],
+      "layout": "chorus_echo",
+      "accent": "#7ef9e0",
+      "start": 50.33,
+      "end": 61.15,
+      "chars": [
+        {
+          "c": "深",
+          "script": "kanji",
+          "start": 50.33,
+          "end": 50.79,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 50.79,
+          "end": 50.93,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 50.93,
+          "end": 51.36,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 51.36,
+          "end": 51.72,
+          "line": 0
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 51.82,
+          "end": 52.09,
+          "line": 1
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 52.09,
+          "end": 52.31,
+          "line": 1
+        },
+        {
+          "c": "ど",
+          "script": "hiragana",
+          "start": 52.31,
+          "end": 52.42,
+          "line": 1
+        },
+        {
+          "c": "知",
+          "script": "kanji",
+          "start": 52.42,
+          "end": 52.71,
+          "line": 1
+        },
+        {
+          "c": "り",
+          "script": "hiragana",
+          "start": 52.71,
+          "end": 52.96,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 52.96,
+          "end": 53.19,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 53.19,
+          "end": 53.54,
+          "line": 1
+        },
+        {
+          "c": "心",
+          "script": "kanji",
+          "start": 53.54,
+          "end": 54.0,
+          "line": 2
+        },
+        {
+          "c": "惹",
+          "script": "kanji",
+          "start": 54.43,
+          "end": 54.9,
+          "line": 2
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 54.9,
+          "end": 55.32,
+          "line": 2
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 55.32,
+          "end": 55.61,
+          "line": 2
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 55.61,
+          "end": 55.84,
+          "line": 2
+        },
+        {
+          "c": "あ",
+          "script": "hiragana",
+          "start": 55.84,
+          "end": 55.99,
+          "line": 2
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 55.99,
+          "end": 56.19,
+          "line": 2
+        },
+        {
+          "c": "人",
+          "script": "kanji",
+          "start": 56.19,
+          "end": 56.7,
+          "line": 2
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 56.7,
+          "end": 56.9,
+          "line": 2
+        },
+        {
+          "c": "見",
+          "script": "kanji",
+          "start": 56.9,
+          "end": 57.12,
+          "line": 2
+        },
+        {
+          "c": "つ",
+          "script": "hiragana",
+          "start": 57.12,
+          "end": 57.33,
+          "line": 2
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 57.33,
+          "end": 57.53,
+          "line": 2
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 57.53,
+          "end": 59.1,
+          "line": 2
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 59.1,
+          "end": 59.27,
+          "line": 2
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 59.27,
+          "end": 61.15,
+          "line": 2
+        }
+      ],
+      "vis_start": 50.19,
+      "vis_end": 62.0
+    },
+    {
+      "id": 8,
+      "jp": "昼も夜も無かったこの場所なのに眠れない夜は続く",
+      "zh": "在这片本无昼夜之分的海底　失眠的长夜却依然延续",
+      "splits": [
+        15
+      ],
+      "layout": "horizon_split",
+      "accent": "#93c5fd",
+      "start": 64.02,
+      "end": 70.9,
+      "chars": [
+        {
+          "c": "昼",
+          "script": "kanji",
+          "start": 64.02,
+          "end": 64.49,
+          "line": 0
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 64.49,
+          "end": 64.7,
+          "line": 0
+        },
+        {
+          "c": "夜",
+          "script": "kanji",
+          "start": 64.7,
+          "end": 65.2,
+          "line": 0
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 65.2,
+          "end": 65.42,
+          "line": 0
+        },
+        {
+          "c": "無",
+          "script": "kanji",
+          "start": 65.42,
+          "end": 65.88,
+          "line": 0
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 65.88,
+          "end": 66.2,
+          "line": 0
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 66.2,
+          "end": 66.27,
+          "line": 0
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 66.27,
+          "end": 66.53,
+          "line": 0
+        },
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 66.53,
+          "end": 66.7,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 66.7,
+          "end": 66.94,
+          "line": 0
+        },
+        {
+          "c": "場",
+          "script": "kanji",
+          "start": 66.94,
+          "end": 67.09,
+          "line": 0
+        },
+        {
+          "c": "所",
+          "script": "kanji",
+          "start": 67.09,
+          "end": 67.68,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 67.68,
+          "end": 68.05,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 68.05,
+          "end": 68.39,
+          "line": 0
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 68.39,
+          "end": 68.59,
+          "line": 0
+        },
+        {
+          "c": "眠",
+          "script": "kanji",
+          "start": 68.59,
+          "end": 69.12,
+          "line": 1
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 69.12,
+          "end": 69.31,
+          "line": 1
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 69.31,
+          "end": 69.59,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 69.59,
+          "end": 69.64,
+          "line": 1
+        },
+        {
+          "c": "夜",
+          "script": "kanji",
+          "start": 69.64,
+          "end": 70.02,
+          "line": 1
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 70.02,
+          "end": 70.23,
+          "line": 1
+        },
+        {
+          "c": "続",
+          "script": "kanji",
+          "start": 70.23,
+          "end": 70.73,
+          "line": 1
+        },
+        {
+          "c": "く",
+          "script": "hiragana",
+          "start": 70.73,
+          "end": 70.9,
+          "line": 1
+        }
+      ],
+      "vis_start": 63.88,
+      "vis_end": 70.92
+    },
+    {
+      "id": 9,
+      "jp": "自由の羽を大きく広げて泳ぐあなたは綺麗でした",
+      "zh": "张开自由双翼自在畅游的你　身影是那样澄澈美丽",
+      "splits": [
+        11
+      ],
+      "layout": "vertical_right",
+      "accent": "#a5f3fc",
+      "start": 70.96,
+      "end": 78.21,
+      "chars": [
+        {
+          "c": "自",
+          "script": "kanji",
+          "start": 70.96,
+          "end": 71.34,
+          "line": 0
+        },
+        {
+          "c": "由",
+          "script": "kanji",
+          "start": 71.34,
+          "end": 71.75,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 71.75,
+          "end": 72.02,
+          "line": 0
+        },
+        {
+          "c": "羽",
+          "script": "kanji",
+          "start": 72.02,
+          "end": 72.46,
+          "line": 0
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 72.46,
+          "end": 72.82,
+          "line": 0
+        },
+        {
+          "c": "大",
+          "script": "kanji",
+          "start": 72.82,
+          "end": 73.04,
+          "line": 0
+        },
+        {
+          "c": "き",
+          "script": "hiragana",
+          "start": 73.04,
+          "end": 73.34,
+          "line": 0
+        },
+        {
+          "c": "く",
+          "script": "hiragana",
+          "start": 73.34,
+          "end": 73.48,
+          "line": 0
+        },
+        {
+          "c": "広",
+          "script": "kanji",
+          "start": 73.48,
+          "end": 73.92,
+          "line": 0
+        },
+        {
+          "c": "げ",
+          "script": "hiragana",
+          "start": 73.92,
+          "end": 74.21,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 74.21,
+          "end": 74.78,
+          "line": 0
+        },
+        {
+          "c": "泳",
+          "script": "kanji",
+          "start": 74.78,
+          "end": 75.1,
+          "line": 1
+        },
+        {
+          "c": "ぐ",
+          "script": "hiragana",
+          "start": 75.1,
+          "end": 75.31,
+          "line": 1
+        },
+        {
+          "c": "あ",
+          "script": "hiragana",
+          "start": 75.31,
+          "end": 75.51,
+          "line": 1
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 75.51,
+          "end": 75.73,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 75.73,
+          "end": 75.94,
+          "line": 1
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 75.94,
+          "end": 76.17,
+          "line": 1
+        },
+        {
+          "c": "綺",
+          "script": "kanji",
+          "start": 76.17,
+          "end": 76.4,
+          "line": 1
+        },
+        {
+          "c": "麗",
+          "script": "kanji",
+          "start": 76.4,
+          "end": 76.95,
+          "line": 1
+        },
+        {
+          "c": "で",
+          "script": "hiragana",
+          "start": 76.95,
+          "end": 77.36,
+          "line": 1
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 77.36,
+          "end": 77.59,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 77.79,
+          "end": 78.21,
+          "line": 1
+        }
+      ],
+      "vis_start": 70.82,
+      "vis_end": 78.27
+    },
+    {
+      "id": 10,
+      "jp": "そしてまた光は降りそそぐ見とれていたら目が合った",
+      "zh": "而后微光再次倾洒而下　痴痴凝望间　四目悄然相对",
+      "splits": [
+        12
+      ],
+      "layout": "diagonal_sweep",
+      "accent": "#bae6fd",
+      "start": 78.31,
+      "end": 85.19,
+      "chars": [
+        {
+          "c": "そ",
+          "script": "hiragana",
+          "start": 78.31,
+          "end": 78.49,
+          "line": 0
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 78.49,
+          "end": 78.82,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 78.82,
+          "end": 78.93,
+          "line": 0
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 78.93,
+          "end": 79.01,
+          "line": 0
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 79.01,
+          "end": 79.23,
+          "line": 0
+        },
+        {
+          "c": "光",
+          "script": "kanji",
+          "start": 79.23,
+          "end": 79.89,
+          "line": 0
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 79.89,
+          "end": 80.05,
+          "line": 0
+        },
+        {
+          "c": "降",
+          "script": "kanji",
+          "start": 80.05,
+          "end": 80.31,
+          "line": 0
+        },
+        {
+          "c": "り",
+          "script": "hiragana",
+          "start": 80.31,
+          "end": 80.68,
+          "line": 0
+        },
+        {
+          "c": "そ",
+          "script": "hiragana",
+          "start": 80.68,
+          "end": 80.93,
+          "line": 0
+        },
+        {
+          "c": "そ",
+          "script": "hiragana",
+          "start": 80.93,
+          "end": 81.11,
+          "line": 0
+        },
+        {
+          "c": "ぐ",
+          "script": "hiragana",
+          "start": 81.11,
+          "end": 81.49,
+          "line": 0
+        },
+        {
+          "c": "見",
+          "script": "kanji",
+          "start": 81.77,
+          "end": 82.05,
+          "line": 1
+        },
+        {
+          "c": "と",
+          "script": "hiragana",
+          "start": 82.05,
+          "end": 82.21,
+          "line": 1
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 82.21,
+          "end": 82.51,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 82.51,
+          "end": 82.76,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 82.76,
+          "end": 82.96,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 82.96,
+          "end": 83.37,
+          "line": 1
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 83.37,
+          "end": 83.59,
+          "line": 1
+        },
+        {
+          "c": "目",
+          "script": "kanji",
+          "start": 83.59,
+          "end": 83.8,
+          "line": 1
+        },
+        {
+          "c": "が",
+          "script": "hiragana",
+          "start": 83.8,
+          "end": 84.24,
+          "line": 1
+        },
+        {
+          "c": "合",
+          "script": "kanji",
+          "start": 84.24,
+          "end": 84.69,
+          "line": 1
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 84.69,
+          "end": 84.72,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 84.72,
+          "end": 85.19,
+          "line": 1
+        }
+      ],
+      "vis_start": 78.17,
+      "vis_end": 85.34
+    },
+    {
+      "id": 11,
+      "jp": "気付いてこっちを振り返るあなたに嘘つきな私…",
+      "zh": "察觉目光而回首望来的你　与仍在说谎的我自己……",
+      "splits": [
+        16
+      ],
+      "layout": "left_editorial",
+      "accent": "#f0abfc",
+      "start": 85.38,
+      "end": 91.83,
+      "chars": [
+        {
+          "c": "気",
+          "script": "kanji",
+          "start": 85.38,
+          "end": 85.58,
+          "line": 0
+        },
+        {
+          "c": "付",
+          "script": "kanji",
+          "start": 85.58,
+          "end": 85.69,
+          "line": 0
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 85.69,
+          "end": 85.82,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 85.82,
+          "end": 85.95,
+          "line": 0
+        },
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 85.95,
+          "end": 86.03,
+          "line": 0
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 86.03,
+          "end": 86.06,
+          "line": 0
+        },
+        {
+          "c": "ち",
+          "script": "hiragana",
+          "start": 86.06,
+          "end": 86.27,
+          "line": 0
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 86.27,
+          "end": 86.36,
+          "line": 0
+        },
+        {
+          "c": "振",
+          "script": "kanji",
+          "start": 86.36,
+          "end": 86.46,
+          "line": 0
+        },
+        {
+          "c": "り",
+          "script": "hiragana",
+          "start": 86.46,
+          "end": 86.56,
+          "line": 0
+        },
+        {
+          "c": "返",
+          "script": "kanji",
+          "start": 86.56,
+          "end": 87.08,
+          "line": 0
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 87.08,
+          "end": 87.36,
+          "line": 0
+        },
+        {
+          "c": "あ",
+          "script": "hiragana",
+          "start": 87.36,
+          "end": 87.67,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 87.67,
+          "end": 87.98,
+          "line": 0
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 87.98,
+          "end": 88.17,
+          "line": 0
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 88.17,
+          "end": 88.72,
+          "line": 0
+        },
+        {
+          "c": "嘘",
+          "script": "kanji",
+          "start": 88.86,
+          "end": 89.41,
+          "line": 1
+        },
+        {
+          "c": "つ",
+          "script": "hiragana",
+          "start": 89.41,
+          "end": 89.51,
+          "line": 1
+        },
+        {
+          "c": "き",
+          "script": "hiragana",
+          "start": 89.51,
+          "end": 89.71,
+          "line": 1
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 89.71,
+          "end": 90.12,
+          "line": 1
+        },
+        {
+          "c": "私",
+          "script": "kanji",
+          "start": 90.12,
+          "end": 91.83,
+          "line": 1
+        },
+        {
+          "c": "…",
+          "script": "punct",
+          "start": 91.83,
+          "end": 91.83,
+          "line": 1
+        }
+      ],
+      "vis_start": 85.24,
+      "vis_end": 92.138
+    },
+    {
+      "id": 12,
+      "jp": "深海少女わざわざ沈む暗闇のさなかに赤い頬",
+      "zh": "深海少女　偏又执意沉入深处　在漆黑幽暗中悄悄染红了脸颊",
+      "splits": [
+        4,
+        10
+      ],
+      "layout": "chorus_hero",
+      "accent": "#fda4af",
+      "start": 92.39,
+      "end": 98.76,
+      "chars": [
+        {
+          "c": "深",
+          "script": "kanji",
+          "start": 92.39,
+          "end": 92.84,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 92.84,
+          "end": 92.94,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 92.94,
+          "end": 93.39,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 93.39,
+          "end": 93.77,
+          "line": 0
+        },
+        {
+          "c": "わ",
+          "script": "hiragana",
+          "start": 93.77,
+          "end": 94.14,
+          "line": 1
+        },
+        {
+          "c": "ざ",
+          "script": "hiragana",
+          "start": 94.14,
+          "end": 94.33,
+          "line": 1
+        },
+        {
+          "c": "わ",
+          "script": "hiragana",
+          "start": 94.33,
+          "end": 94.53,
+          "line": 1
+        },
+        {
+          "c": "ざ",
+          "script": "hiragana",
+          "start": 94.53,
+          "end": 94.66,
+          "line": 1
+        },
+        {
+          "c": "沈",
+          "script": "kanji",
+          "start": 94.66,
+          "end": 95.18,
+          "line": 1
+        },
+        {
+          "c": "む",
+          "script": "hiragana",
+          "start": 95.18,
+          "end": 95.56,
+          "line": 1
+        },
+        {
+          "c": "暗",
+          "script": "kanji",
+          "start": 95.65,
+          "end": 96.08,
+          "line": 2
+        },
+        {
+          "c": "闇",
+          "script": "kanji",
+          "start": 96.08,
+          "end": 96.73,
+          "line": 2
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 96.73,
+          "end": 96.9,
+          "line": 2
+        },
+        {
+          "c": "さ",
+          "script": "hiragana",
+          "start": 96.9,
+          "end": 97.19,
+          "line": 2
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 97.19,
+          "end": 97.4,
+          "line": 2
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 97.4,
+          "end": 97.58,
+          "line": 2
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 97.58,
+          "end": 97.88,
+          "line": 2
+        },
+        {
+          "c": "赤",
+          "script": "kanji",
+          "start": 97.88,
+          "end": 98.15,
+          "line": 2
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 98.15,
+          "end": 98.51,
+          "line": 2
+        },
+        {
+          "c": "頬",
+          "script": "kanji",
+          "start": 98.51,
+          "end": 98.76,
+          "line": 2
+        }
+      ],
+      "vis_start": 92.25,
+      "vis_end": 98.94
+    },
+    {
+      "id": 13,
+      "jp": "深海少女ハダカの心をみせる勇気黒い海がまだ許さない",
+      "zh": "深海少女　坦露赤裸真心的勇气　这片黑海至今仍未肯应允",
+      "splits": [
+        4,
+        15
+      ],
+      "layout": "chorus_echo",
+      "accent": "#67e8f9",
+      "start": 99.01,
+      "end": 109.49,
+      "chars": [
+        {
+          "c": "深",
+          "script": "kanji",
+          "start": 99.01,
+          "end": 99.82,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 99.82,
+          "end": 99.94,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 99.94,
+          "end": 100.43,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 100.43,
+          "end": 100.7,
+          "line": 0
+        },
+        {
+          "c": "ハ",
+          "script": "katakana",
+          "start": 100.7,
+          "end": 100.92,
+          "line": 1
+        },
+        {
+          "c": "ダ",
+          "script": "katakana",
+          "start": 100.92,
+          "end": 101.14,
+          "line": 1
+        },
+        {
+          "c": "カ",
+          "script": "katakana",
+          "start": 101.14,
+          "end": 101.32,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 101.32,
+          "end": 101.56,
+          "line": 1
+        },
+        {
+          "c": "心",
+          "script": "kanji",
+          "start": 101.56,
+          "end": 102.1,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 102.1,
+          "end": 102.55,
+          "line": 1
+        },
+        {
+          "c": "み",
+          "script": "hiragana",
+          "start": 102.55,
+          "end": 103.44,
+          "line": 1
+        },
+        {
+          "c": "せ",
+          "script": "hiragana",
+          "start": 103.44,
+          "end": 103.58,
+          "line": 1
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 103.58,
+          "end": 103.8,
+          "line": 1
+        },
+        {
+          "c": "勇",
+          "script": "kanji",
+          "start": 103.8,
+          "end": 103.96,
+          "line": 1
+        },
+        {
+          "c": "気",
+          "script": "kanji",
+          "start": 103.96,
+          "end": 104.41,
+          "line": 1
+        },
+        {
+          "c": "黒",
+          "script": "kanji",
+          "start": 104.41,
+          "end": 104.89,
+          "line": 2
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 104.89,
+          "end": 105.11,
+          "line": 2
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 105.21,
+          "end": 105.54,
+          "line": 2
+        },
+        {
+          "c": "が",
+          "script": "hiragana",
+          "start": 105.54,
+          "end": 105.73,
+          "line": 2
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 105.73,
+          "end": 105.96,
+          "line": 2
+        },
+        {
+          "c": "だ",
+          "script": "hiragana",
+          "start": 105.96,
+          "end": 106.14,
+          "line": 2
+        },
+        {
+          "c": "許",
+          "script": "kanji",
+          "start": 106.14,
+          "end": 106.51,
+          "line": 2
+        },
+        {
+          "c": "さ",
+          "script": "hiragana",
+          "start": 106.51,
+          "end": 108.16,
+          "line": 2
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 108.16,
+          "end": 108.37,
+          "line": 2
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 108.37,
+          "end": 109.49,
+          "line": 2
+        }
+      ],
+      "vis_start": 98.87,
+      "vis_end": 109.65
+    },
+    {
+      "id": 14,
+      "jp": "こんなに服は汚れてしまった笑顔も醜くゆがんでいった",
+      "zh": "衣衫早已沾满泥泞斑驳　连笑容也逐渐变得扭曲丑陋",
+      "splits": [
+        13
+      ],
+      "layout": "staggered_dual",
+      "accent": "#94a3b8",
+      "start": 109.69,
+      "end": 115.65,
+      "chars": [
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 109.69,
+          "end": 109.91,
+          "line": 0
+        },
+        {
+          "c": "ん",
+          "script": "hiragana",
+          "start": 109.91,
+          "end": 110.01,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 110.01,
+          "end": 110.3,
+          "line": 0
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 110.3,
+          "end": 110.53,
+          "line": 0
+        },
+        {
+          "c": "服",
+          "script": "kanji",
+          "start": 110.62,
+          "end": 110.75,
+          "line": 0
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 110.75,
+          "end": 110.88,
+          "line": 0
+        },
+        {
+          "c": "汚",
+          "script": "kanji",
+          "start": 110.88,
+          "end": 111.56,
+          "line": 0
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 111.56,
+          "end": 111.85,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 111.85,
+          "end": 111.96,
+          "line": 0
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 111.96,
+          "end": 112.3,
+          "line": 0
+        },
+        {
+          "c": "ま",
+          "script": "hiragana",
+          "start": 112.3,
+          "end": 112.78,
+          "line": 0
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 112.78,
+          "end": 112.93,
+          "line": 0
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 112.93,
+          "end": 113.22,
+          "line": 0
+        },
+        {
+          "c": "笑",
+          "script": "kanji",
+          "start": 113.43,
+          "end": 113.61,
+          "line": 1
+        },
+        {
+          "c": "顔",
+          "script": "kanji",
+          "start": 113.61,
+          "end": 114.05,
+          "line": 1
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 114.05,
+          "end": 114.27,
+          "line": 1
+        },
+        {
+          "c": "醜",
+          "script": "kanji",
+          "start": 114.27,
+          "end": 114.68,
+          "line": 1
+        },
+        {
+          "c": "く",
+          "script": "hiragana",
+          "start": 114.68,
+          "end": 114.8,
+          "line": 1
+        },
+        {
+          "c": "ゆ",
+          "script": "hiragana",
+          "start": 114.8,
+          "end": 114.91,
+          "line": 1
+        },
+        {
+          "c": "が",
+          "script": "hiragana",
+          "start": 114.91,
+          "end": 114.99,
+          "line": 1
+        },
+        {
+          "c": "ん",
+          "script": "hiragana",
+          "start": 114.99,
+          "end": 115.15,
+          "line": 1
+        },
+        {
+          "c": "で",
+          "script": "hiragana",
+          "start": 115.15,
+          "end": 115.21,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 115.21,
+          "end": 115.29,
+          "line": 1
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 115.29,
+          "end": 115.36,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 115.36,
+          "end": 115.65,
+          "line": 1
+        }
+      ],
+      "vis_start": 109.55,
+      "vis_end": 116.1725
+    },
+    {
+      "id": 15,
+      "jp": "誰にも合わせる顔なんて無いのもう放っておいてよ！",
+      "zh": "已经没有颜面去面对任何人了　拜托别再管我了好不好！",
+      "splits": [
+        14
+      ],
+      "layout": "shatter_burst",
+      "accent": "#fda4af",
+      "start": 116.6,
+      "end": 125.6,
+      "chars": [
+        {
+          "c": "誰",
+          "script": "kanji",
+          "start": 116.6,
+          "end": 116.83,
+          "line": 0
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 117.07,
+          "end": 117.53,
+          "line": 0
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 117.9,
+          "end": 118.24,
+          "line": 0
+        },
+        {
+          "c": "合",
+          "script": "kanji",
+          "start": 118.24,
+          "end": 118.41,
+          "line": 0
+        },
+        {
+          "c": "わ",
+          "script": "hiragana",
+          "start": 118.41,
+          "end": 118.6,
+          "line": 0
+        },
+        {
+          "c": "せ",
+          "script": "hiragana",
+          "start": 118.6,
+          "end": 118.85,
+          "line": 0
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 118.85,
+          "end": 118.97,
+          "line": 0
+        },
+        {
+          "c": "顔",
+          "script": "kanji",
+          "start": 119.05,
+          "end": 119.52,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 119.52,
+          "end": 119.82,
+          "line": 0
+        },
+        {
+          "c": "ん",
+          "script": "hiragana",
+          "start": 119.82,
+          "end": 119.99,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 119.99,
+          "end": 120.13,
+          "line": 0
+        },
+        {
+          "c": "無",
+          "script": "kanji",
+          "start": 120.13,
+          "end": 120.43,
+          "line": 0
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 120.43,
+          "end": 120.64,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 120.64,
+          "end": 121.55,
+          "line": 0
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 121.87,
+          "end": 122.26,
+          "line": 1
+        },
+        {
+          "c": "う",
+          "script": "hiragana",
+          "start": 122.26,
+          "end": 122.65,
+          "line": 1
+        },
+        {
+          "c": "放",
+          "script": "kanji",
+          "start": 122.65,
+          "end": 122.79,
+          "line": 1
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 122.79,
+          "end": 122.82,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 122.82,
+          "end": 123.07,
+          "line": 1
+        },
+        {
+          "c": "お",
+          "script": "hiragana",
+          "start": 123.07,
+          "end": 123.48,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 123.48,
+          "end": 123.7,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 123.7,
+          "end": 123.78,
+          "line": 1
+        },
+        {
+          "c": "よ",
+          "script": "hiragana",
+          "start": 125.14,
+          "end": 125.6,
+          "line": 1
+        },
+        {
+          "c": "！",
+          "script": "punct",
+          "start": 125.6,
+          "end": 125.6,
+          "line": 1
+        }
+      ],
+      "vis_start": 116.46,
+      "vis_end": 126.04
+    },
+    {
+      "id": 16,
+      "jp": "声にならない気持ちが溢れてとけた",
+      "zh": "无法化作言语的心意漫溢而出　消融在深海之中",
+      "splits": [
+        10
+      ],
+      "layout": "quiet_center",
+      "accent": "#cbd5e1",
+      "start": 126.4,
+      "end": 143.23,
+      "chars": [
+        {
+          "c": "声",
+          "script": "kanji",
+          "start": 126.4,
+          "end": 127.39,
+          "line": 0
+        },
+        {
+          "c": "に",
+          "script": "hiragana",
+          "start": 127.83,
+          "end": 128.27,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 137.95,
+          "end": 138.76,
+          "line": 0
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 138.76,
+          "end": 139.21,
+          "line": 0
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 139.21,
+          "end": 139.51,
+          "line": 0
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 139.51,
+          "end": 139.65,
+          "line": 0
+        },
+        {
+          "c": "気",
+          "script": "kanji",
+          "start": 139.65,
+          "end": 139.86,
+          "line": 0
+        },
+        {
+          "c": "持",
+          "script": "kanji",
+          "start": 139.86,
+          "end": 140.03,
+          "line": 0
+        },
+        {
+          "c": "ち",
+          "script": "hiragana",
+          "start": 140.03,
+          "end": 140.31,
+          "line": 0
+        },
+        {
+          "c": "が",
+          "script": "hiragana",
+          "start": 140.31,
+          "end": 140.51,
+          "line": 0
+        },
+        {
+          "c": "溢",
+          "script": "kanji",
+          "start": 140.51,
+          "end": 141.13,
+          "line": 1
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 141.13,
+          "end": 141.78,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 141.78,
+          "end": 141.95,
+          "line": 1
+        },
+        {
+          "c": "と",
+          "script": "hiragana",
+          "start": 142.23,
+          "end": 142.73,
+          "line": 1
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 142.73,
+          "end": 142.97,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 142.97,
+          "end": 143.23,
+          "line": 1
+        }
+      ],
+      "vis_start": 126.26,
+      "vis_end": 144.08
+    },
+    {
+      "id": 17,
+      "jp": "次の瞬間、君が突然姿を消した",
+      "zh": "就在下一瞬　你的身影骤然消失无踪",
+      "splits": [
+        5
+      ],
+      "layout": "horizon_split",
+      "accent": "#e2e8f0",
+      "start": 144.89,
+      "end": 151.87,
+      "chars": [
+        {
+          "c": "次",
+          "script": "kanji",
+          "start": 144.89,
+          "end": 145.35,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 145.35,
+          "end": 145.46,
+          "line": 0
+        },
+        {
+          "c": "瞬",
+          "script": "kanji",
+          "start": 145.46,
+          "end": 145.76,
+          "line": 0
+        },
+        {
+          "c": "間",
+          "script": "kanji",
+          "start": 145.76,
+          "end": 145.87,
+          "line": 0
+        },
+        {
+          "c": "、",
+          "script": "punct",
+          "start": 145.87,
+          "end": 145.87,
+          "line": 0
+        },
+        {
+          "c": "君",
+          "script": "kanji",
+          "start": 145.87,
+          "end": 146.9,
+          "line": 1
+        },
+        {
+          "c": "が",
+          "script": "hiragana",
+          "start": 146.9,
+          "end": 147.13,
+          "line": 1
+        },
+        {
+          "c": "突",
+          "script": "kanji",
+          "start": 147.13,
+          "end": 147.47,
+          "line": 1
+        },
+        {
+          "c": "然",
+          "script": "kanji",
+          "start": 147.47,
+          "end": 147.94,
+          "line": 1
+        },
+        {
+          "c": "姿",
+          "script": "kanji",
+          "start": 147.94,
+          "end": 149.54,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 149.54,
+          "end": 149.74,
+          "line": 1
+        },
+        {
+          "c": "消",
+          "script": "kanji",
+          "start": 149.74,
+          "end": 149.85,
+          "line": 1
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 149.85,
+          "end": 150.22,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 150.72,
+          "end": 151.87,
+          "line": 1
+        }
+      ],
+      "vis_start": 144.75,
+      "vis_end": 152.706
+    },
+    {
+      "id": 18,
+      "jp": "心配性の彼女は焦る闇が彼を隠しひとりきり",
+      "zh": "易患得患失的她慌了神　黑暗将他吞没　只余孤身一人",
+      "splits": [
+        9
+      ],
+      "layout": "vertical_left",
+      "accent": "#bae6fd",
+      "start": 153.39,
+      "end": 160.45,
+      "chars": [
+        {
+          "c": "心",
+          "script": "kanji",
+          "start": 153.39,
+          "end": 153.93,
+          "line": 0
+        },
+        {
+          "c": "配",
+          "script": "kanji",
+          "start": 153.93,
+          "end": 154.26,
+          "line": 0
+        },
+        {
+          "c": "性",
+          "script": "kanji",
+          "start": 154.26,
+          "end": 154.54,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 154.73,
+          "end": 155.16,
+          "line": 0
+        },
+        {
+          "c": "彼",
+          "script": "kanji",
+          "start": 155.16,
+          "end": 155.43,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 155.43,
+          "end": 155.86,
+          "line": 0
+        },
+        {
+          "c": "は",
+          "script": "hiragana",
+          "start": 155.86,
+          "end": 156.08,
+          "line": 0
+        },
+        {
+          "c": "焦",
+          "script": "kanji",
+          "start": 156.08,
+          "end": 156.51,
+          "line": 0
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 156.51,
+          "end": 156.93,
+          "line": 0
+        },
+        {
+          "c": "闇",
+          "script": "kanji",
+          "start": 156.93,
+          "end": 157.39,
+          "line": 1
+        },
+        {
+          "c": "が",
+          "script": "hiragana",
+          "start": 157.39,
+          "end": 157.82,
+          "line": 1
+        },
+        {
+          "c": "彼",
+          "script": "kanji",
+          "start": 157.82,
+          "end": 158.3,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 158.3,
+          "end": 158.45,
+          "line": 1
+        },
+        {
+          "c": "隠",
+          "script": "kanji",
+          "start": 158.53,
+          "end": 158.82,
+          "line": 1
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 158.82,
+          "end": 159.11,
+          "line": 1
+        },
+        {
+          "c": "ひ",
+          "script": "hiragana",
+          "start": 159.11,
+          "end": 159.45,
+          "line": 1
+        },
+        {
+          "c": "と",
+          "script": "hiragana",
+          "start": 159.45,
+          "end": 159.51,
+          "line": 1
+        },
+        {
+          "c": "り",
+          "script": "hiragana",
+          "start": 159.51,
+          "end": 159.79,
+          "line": 1
+        },
+        {
+          "c": "き",
+          "script": "hiragana",
+          "start": 159.79,
+          "end": 160.05,
+          "line": 1
+        },
+        {
+          "c": "り",
+          "script": "hiragana",
+          "start": 160.05,
+          "end": 160.45,
+          "line": 1
+        }
+      ],
+      "vis_start": 153.25,
+      "vis_end": 160.47
+    },
+    {
+      "id": 19,
+      "jp": "限界少女その手を伸ばす",
+      "zh": "限界少女　终于奋力伸出那双手",
+      "splits": [
+        4
+      ],
+      "layout": "shatter_burst",
+      "accent": "#fef08a",
+      "start": 160.51,
+      "end": 163.67,
+      "chars": [
+        {
+          "c": "限",
+          "script": "kanji",
+          "start": 160.51,
+          "end": 160.9,
+          "line": 0
+        },
+        {
+          "c": "界",
+          "script": "kanji",
+          "start": 160.9,
+          "end": 161.27,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 161.27,
+          "end": 161.71,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 161.71,
+          "end": 162.03,
+          "line": 0
+        },
+        {
+          "c": "そ",
+          "script": "hiragana",
+          "start": 162.03,
+          "end": 162.41,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 162.41,
+          "end": 162.66,
+          "line": 1
+        },
+        {
+          "c": "手",
+          "script": "kanji",
+          "start": 162.66,
+          "end": 162.9,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 162.9,
+          "end": 163.06,
+          "line": 1
+        },
+        {
+          "c": "伸",
+          "script": "kanji",
+          "start": 163.06,
+          "end": 163.29,
+          "line": 1
+        },
+        {
+          "c": "ば",
+          "script": "hiragana",
+          "start": 163.29,
+          "end": 163.45,
+          "line": 1
+        },
+        {
+          "c": "す",
+          "script": "hiragana",
+          "start": 163.45,
+          "end": 163.67,
+          "line": 1
+        }
+      ],
+      "vis_start": 160.37,
+      "vis_end": 163.85
+    },
+    {
+      "id": 20,
+      "jp": "「ほらね、君も素敵な色を隠してた」",
+      "zh": "「你看呀，其实你也一直藏着如此动人的色彩」",
+      "splits": [
+        5
+      ],
+      "layout": "quote_focus",
+      "accent": "#fde68a",
+      "start": 163.91,
+      "end": 170.45,
+      "chars": [
+        {
+          "c": "「",
+          "script": "punct",
+          "start": 163.91,
+          "end": 163.91,
+          "line": 0
+        },
+        {
+          "c": "ほ",
+          "script": "hiragana",
+          "start": 163.91,
+          "end": 164.15,
+          "line": 0
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 164.15,
+          "end": 164.42,
+          "line": 0
+        },
+        {
+          "c": "ね",
+          "script": "hiragana",
+          "start": 164.42,
+          "end": 164.65,
+          "line": 0
+        },
+        {
+          "c": "、",
+          "script": "punct",
+          "start": 164.65,
+          "end": 164.65,
+          "line": 0
+        },
+        {
+          "c": "君",
+          "script": "kanji",
+          "start": 164.82,
+          "end": 165.72,
+          "line": 1
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 165.72,
+          "end": 165.84,
+          "line": 1
+        },
+        {
+          "c": "素",
+          "script": "kanji",
+          "start": 165.84,
+          "end": 166.12,
+          "line": 1
+        },
+        {
+          "c": "敵",
+          "script": "kanji",
+          "start": 166.12,
+          "end": 166.33,
+          "line": 1
+        },
+        {
+          "c": "な",
+          "script": "hiragana",
+          "start": 166.55,
+          "end": 166.85,
+          "line": 1
+        },
+        {
+          "c": "色",
+          "script": "kanji",
+          "start": 166.85,
+          "end": 167.1,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 167.1,
+          "end": 167.46,
+          "line": 1
+        },
+        {
+          "c": "隠",
+          "script": "kanji",
+          "start": 167.46,
+          "end": 167.82,
+          "line": 1
+        },
+        {
+          "c": "し",
+          "script": "hiragana",
+          "start": 167.82,
+          "end": 169.47,
+          "line": 1
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 169.47,
+          "end": 169.67,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 169.67,
+          "end": 170.45,
+          "line": 1
+        },
+        {
+          "c": "」",
+          "script": "punct",
+          "start": 170.45,
+          "end": 170.45,
+          "line": 1
+        }
+      ],
+      "vis_start": 163.77,
+      "vis_end": 170.736
+    },
+    {
+      "id": 21,
+      "jp": "深海少女腕を引かれる歌う祝福のマリンスノー",
+      "zh": "深海少女　被人轻轻牵起手臂　漫天海雪正为她高歌祝福",
+      "splits": [
+        4,
+        10
+      ],
+      "layout": "chorus_hero",
+      "accent": "#7ef9e0",
+      "start": 170.97,
+      "end": 177.64,
+      "chars": [
+        {
+          "c": "深",
+          "script": "kanji",
+          "start": 170.97,
+          "end": 171.62,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 171.62,
+          "end": 171.81,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 171.81,
+          "end": 172.2,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 172.2,
+          "end": 172.55,
+          "line": 0
+        },
+        {
+          "c": "腕",
+          "script": "kanji",
+          "start": 172.79,
+          "end": 173.17,
+          "line": 1
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 173.17,
+          "end": 173.34,
+          "line": 1
+        },
+        {
+          "c": "引",
+          "script": "kanji",
+          "start": 173.34,
+          "end": 173.68,
+          "line": 1
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 173.68,
+          "end": 173.77,
+          "line": 1
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 173.77,
+          "end": 174.04,
+          "line": 1
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 174.04,
+          "end": 174.31,
+          "line": 1
+        },
+        {
+          "c": "歌",
+          "script": "kanji",
+          "start": 174.66,
+          "end": 174.99,
+          "line": 2
+        },
+        {
+          "c": "う",
+          "script": "hiragana",
+          "start": 174.99,
+          "end": 175.18,
+          "line": 2
+        },
+        {
+          "c": "祝",
+          "script": "kanji",
+          "start": 175.18,
+          "end": 175.78,
+          "line": 2
+        },
+        {
+          "c": "福",
+          "script": "kanji",
+          "start": 175.78,
+          "end": 176.2,
+          "line": 2
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 176.2,
+          "end": 176.44,
+          "line": 2
+        },
+        {
+          "c": "マ",
+          "script": "katakana",
+          "start": 176.44,
+          "end": 176.64,
+          "line": 2
+        },
+        {
+          "c": "リ",
+          "script": "katakana",
+          "start": 176.64,
+          "end": 176.84,
+          "line": 2
+        },
+        {
+          "c": "ン",
+          "script": "katakana",
+          "start": 176.84,
+          "end": 177.04,
+          "line": 2
+        },
+        {
+          "c": "ス",
+          "script": "katakana",
+          "start": 177.04,
+          "end": 177.24,
+          "line": 2
+        },
+        {
+          "c": "ノ",
+          "script": "katakana",
+          "start": 177.24,
+          "end": 177.44,
+          "line": 2
+        },
+        {
+          "c": "ー",
+          "script": "katakana",
+          "start": 177.44,
+          "end": 177.64,
+          "line": 2
+        }
+      ],
+      "vis_start": 170.83,
+      "vis_end": 178.036
+    },
+    {
+      "id": 22,
+      "jp": "深海少女もっと知りたい心惹かれるあの人を見つけたから",
+      "zh": "深海少女　更想去了解一切　因为我已寻见令心弦颤动的那个人",
+      "splits": [
+        4,
+        11
+      ],
+      "layout": "chorus_echo",
+      "accent": "#a7f3d0",
+      "start": 178.36,
+      "end": 190.4,
+      "chars": [
+        {
+          "c": "深",
+          "script": "kanji",
+          "start": 178.36,
+          "end": 178.66,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 178.66,
+          "end": 178.82,
+          "line": 0
+        },
+        {
+          "c": "少",
+          "script": "kanji",
+          "start": 178.82,
+          "end": 179.24,
+          "line": 0
+        },
+        {
+          "c": "女",
+          "script": "kanji",
+          "start": 179.24,
+          "end": 179.67,
+          "line": 0
+        },
+        {
+          "c": "も",
+          "script": "hiragana",
+          "start": 179.67,
+          "end": 180.01,
+          "line": 1
+        },
+        {
+          "c": "っ",
+          "script": "hiragana",
+          "start": 180.01,
+          "end": 180.19,
+          "line": 1
+        },
+        {
+          "c": "と",
+          "script": "hiragana",
+          "start": 180.19,
+          "end": 180.31,
+          "line": 1
+        },
+        {
+          "c": "知",
+          "script": "kanji",
+          "start": 180.31,
+          "end": 180.61,
+          "line": 1
+        },
+        {
+          "c": "り",
+          "script": "hiragana",
+          "start": 180.61,
+          "end": 180.83,
+          "line": 1
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 180.83,
+          "end": 181.09,
+          "line": 1
+        },
+        {
+          "c": "い",
+          "script": "hiragana",
+          "start": 181.09,
+          "end": 181.35,
+          "line": 1
+        },
+        {
+          "c": "心",
+          "script": "kanji",
+          "start": 181.47,
+          "end": 182.23,
+          "line": 2
+        },
+        {
+          "c": "惹",
+          "script": "kanji",
+          "start": 182.57,
+          "end": 182.8,
+          "line": 2
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 182.8,
+          "end": 183.14,
+          "line": 2
+        },
+        {
+          "c": "れ",
+          "script": "hiragana",
+          "start": 183.14,
+          "end": 183.46,
+          "line": 2
+        },
+        {
+          "c": "る",
+          "script": "hiragana",
+          "start": 183.46,
+          "end": 183.69,
+          "line": 2
+        },
+        {
+          "c": "あ",
+          "script": "hiragana",
+          "start": 183.69,
+          "end": 183.93,
+          "line": 2
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 183.93,
+          "end": 184.12,
+          "line": 2
+        },
+        {
+          "c": "人",
+          "script": "kanji",
+          "start": 184.12,
+          "end": 184.57,
+          "line": 2
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 184.57,
+          "end": 184.78,
+          "line": 2
+        },
+        {
+          "c": "見",
+          "script": "kanji",
+          "start": 184.78,
+          "end": 184.99,
+          "line": 2
+        },
+        {
+          "c": "つ",
+          "script": "hiragana",
+          "start": 184.99,
+          "end": 185.21,
+          "line": 2
+        },
+        {
+          "c": "け",
+          "script": "hiragana",
+          "start": 185.21,
+          "end": 185.4,
+          "line": 2
+        },
+        {
+          "c": "た",
+          "script": "hiragana",
+          "start": 185.4,
+          "end": 186.05,
+          "line": 2
+        },
+        {
+          "c": "か",
+          "script": "hiragana",
+          "start": 186.05,
+          "end": 187.15,
+          "line": 2
+        },
+        {
+          "c": "ら",
+          "script": "hiragana",
+          "start": 187.15,
+          "end": 190.4,
+          "line": 2
+        }
+      ],
+      "vis_start": 178.22,
+      "vis_end": 191.25
+    },
+    {
+      "id": 23,
+      "jp": "この海を出て今飛び立つの",
+      "zh": "告别这片深海　此刻振翼高飞吧",
+      "splits": [
+        6
+      ],
+      "layout": "finale_soar",
+      "accent": "#fef9c3",
+      "start": 195.46,
+      "end": 206.07,
+      "chars": [
+        {
+          "c": "こ",
+          "script": "hiragana",
+          "start": 195.46,
+          "end": 195.94,
+          "line": 0
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 195.94,
+          "end": 196.68,
+          "line": 0
+        },
+        {
+          "c": "海",
+          "script": "kanji",
+          "start": 196.68,
+          "end": 197.7,
+          "line": 0
+        },
+        {
+          "c": "を",
+          "script": "hiragana",
+          "start": 197.7,
+          "end": 198.35,
+          "line": 0
+        },
+        {
+          "c": "出",
+          "script": "kanji",
+          "start": 198.35,
+          "end": 198.79,
+          "line": 0
+        },
+        {
+          "c": "て",
+          "script": "hiragana",
+          "start": 198.99,
+          "end": 199.34,
+          "line": 0
+        },
+        {
+          "c": "今",
+          "script": "kanji",
+          "start": 199.55,
+          "end": 201.21,
+          "line": 1
+        },
+        {
+          "c": "飛",
+          "script": "kanji",
+          "start": 202.06,
+          "end": 202.15,
+          "line": 1
+        },
+        {
+          "c": "び",
+          "script": "hiragana",
+          "start": 202.15,
+          "end": 202.43,
+          "line": 1
+        },
+        {
+          "c": "立",
+          "script": "kanji",
+          "start": 202.43,
+          "end": 202.69,
+          "line": 1
+        },
+        {
+          "c": "つ",
+          "script": "hiragana",
+          "start": 202.69,
+          "end": 202.99,
+          "line": 1
+        },
+        {
+          "c": "の",
+          "script": "hiragana",
+          "start": 203.36,
+          "end": 206.07,
+          "line": 1
+        }
+      ],
+      "vis_start": 195.32,
+      "vis_end": 206.92
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "time": 1.083,
+      "pos": 2,
+      "bpm": 131.0
+    },
+    {
+      "index": 1,
+      "time": 1.54,
+      "pos": 1,
+      "bpm": 131.0
+    },
+    {
+      "index": 2,
+      "time": 1.978,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 3,
+      "time": 2.416,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 4,
+      "time": 2.854,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 5,
+      "time": 3.292,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 6,
+      "time": 3.73,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 7,
+      "time": 4.168,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 8,
+      "time": 4.606,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 9,
+      "time": 5.044,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 10,
+      "time": 5.482,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 11,
+      "time": 5.92,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 12,
+      "time": 6.358,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 13,
+      "time": 6.796,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 14,
+      "time": 7.234,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 15,
+      "time": 7.672,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 16,
+      "time": 8.11,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 17,
+      "time": 8.548,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 18,
+      "time": 8.986,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 19,
+      "time": 9.423,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 20,
+      "time": 9.861,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 21,
+      "time": 10.299,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 22,
+      "time": 10.737,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 23,
+      "time": 11.175,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 24,
+      "time": 11.613,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 25,
+      "time": 12.051,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 26,
+      "time": 12.489,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 27,
+      "time": 12.927,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 28,
+      "time": 13.365,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 29,
+      "time": 13.803,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 30,
+      "time": 14.241,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 31,
+      "time": 14.679,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 32,
+      "time": 15.117,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 33,
+      "time": 15.555,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 34,
+      "time": 15.993,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 35,
+      "time": 16.431,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 36,
+      "time": 16.869,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 37,
+      "time": 17.307,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 38,
+      "time": 17.745,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 39,
+      "time": 18.183,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 40,
+      "time": 18.62,
+      "pos": 4,
+      "bpm": 137.0
+    },
+    {
+      "index": 41,
+      "time": 19.058,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 42,
+      "time": 19.496,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 43,
+      "time": 19.934,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 44,
+      "time": 20.372,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 45,
+      "time": 20.81,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 46,
+      "time": 21.248,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 47,
+      "time": 21.686,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 48,
+      "time": 22.124,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 49,
+      "time": 22.562,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 50,
+      "time": 23.0,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 51,
+      "time": 23.438,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 52,
+      "time": 23.876,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 53,
+      "time": 24.314,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 54,
+      "time": 24.752,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 55,
+      "time": 25.19,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 56,
+      "time": 25.628,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 57,
+      "time": 26.066,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 58,
+      "time": 26.504,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 59,
+      "time": 26.942,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 60,
+      "time": 27.38,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 61,
+      "time": 27.817,
+      "pos": 1,
+      "bpm": 137.0
+    },
+    {
+      "index": 62,
+      "time": 28.255,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 63,
+      "time": 28.693,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 64,
+      "time": 29.131,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 65,
+      "time": 29.569,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 66,
+      "time": 30.007,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 67,
+      "time": 30.445,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 68,
+      "time": 30.883,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 69,
+      "time": 31.321,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 70,
+      "time": 31.759,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 71,
+      "time": 32.197,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 72,
+      "time": 32.635,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 73,
+      "time": 33.073,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 74,
+      "time": 33.511,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 75,
+      "time": 33.949,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 76,
+      "time": 34.387,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 77,
+      "time": 34.825,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 78,
+      "time": 35.263,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 79,
+      "time": 35.701,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 80,
+      "time": 36.139,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 81,
+      "time": 36.577,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 82,
+      "time": 37.014,
+      "pos": 2,
+      "bpm": 137.0
+    },
+    {
+      "index": 83,
+      "time": 37.452,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 84,
+      "time": 37.89,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 85,
+      "time": 38.328,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 86,
+      "time": 38.766,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 87,
+      "time": 39.204,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 88,
+      "time": 39.642,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 89,
+      "time": 40.08,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 90,
+      "time": 40.518,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 91,
+      "time": 40.956,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 92,
+      "time": 41.394,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 93,
+      "time": 41.832,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 94,
+      "time": 42.27,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 95,
+      "time": 42.708,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 96,
+      "time": 43.146,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 97,
+      "time": 43.584,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 98,
+      "time": 44.022,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 99,
+      "time": 44.46,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 100,
+      "time": 44.898,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 101,
+      "time": 45.336,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 102,
+      "time": 45.774,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 103,
+      "time": 46.211,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 104,
+      "time": 46.649,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 105,
+      "time": 47.087,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 106,
+      "time": 47.525,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 107,
+      "time": 47.963,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 108,
+      "time": 48.401,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 109,
+      "time": 48.839,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 110,
+      "time": 49.277,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 111,
+      "time": 49.715,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 112,
+      "time": 50.153,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 113,
+      "time": 50.591,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 114,
+      "time": 51.029,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 115,
+      "time": 51.467,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 116,
+      "time": 51.905,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 117,
+      "time": 52.343,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 118,
+      "time": 52.781,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 119,
+      "time": 53.219,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 120,
+      "time": 53.657,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 121,
+      "time": 54.095,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 122,
+      "time": 54.533,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 123,
+      "time": 54.97,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 124,
+      "time": 55.408,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 125,
+      "time": 55.846,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 126,
+      "time": 56.284,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 127,
+      "time": 56.722,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 128,
+      "time": 57.16,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 129,
+      "time": 57.598,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 130,
+      "time": 58.036,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 131,
+      "time": 58.474,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 132,
+      "time": 58.912,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 133,
+      "time": 59.35,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 134,
+      "time": 59.788,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 135,
+      "time": 60.226,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 136,
+      "time": 60.664,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 137,
+      "time": 61.102,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 138,
+      "time": 61.54,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 139,
+      "time": 61.978,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 140,
+      "time": 62.416,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 141,
+      "time": 62.854,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 142,
+      "time": 63.292,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 143,
+      "time": 63.73,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 144,
+      "time": 64.167,
+      "pos": 4,
+      "bpm": 137.0
+    },
+    {
+      "index": 145,
+      "time": 64.605,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 146,
+      "time": 65.043,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 147,
+      "time": 65.481,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 148,
+      "time": 65.919,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 149,
+      "time": 66.357,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 150,
+      "time": 66.795,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 151,
+      "time": 67.233,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 152,
+      "time": 67.671,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 153,
+      "time": 68.109,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 154,
+      "time": 68.547,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 155,
+      "time": 68.985,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 156,
+      "time": 69.423,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 157,
+      "time": 69.861,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 158,
+      "time": 70.299,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 159,
+      "time": 70.737,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 160,
+      "time": 71.175,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 161,
+      "time": 71.613,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 162,
+      "time": 72.051,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 163,
+      "time": 72.489,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 164,
+      "time": 72.927,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 165,
+      "time": 73.364,
+      "pos": 1,
+      "bpm": 137.0
+    },
+    {
+      "index": 166,
+      "time": 73.802,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 167,
+      "time": 74.24,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 168,
+      "time": 74.678,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 169,
+      "time": 75.116,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 170,
+      "time": 75.554,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 171,
+      "time": 75.992,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 172,
+      "time": 76.43,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 173,
+      "time": 76.868,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 174,
+      "time": 77.306,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 175,
+      "time": 77.744,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 176,
+      "time": 78.182,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 177,
+      "time": 78.62,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 178,
+      "time": 79.058,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 179,
+      "time": 79.496,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 180,
+      "time": 79.934,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 181,
+      "time": 80.372,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 182,
+      "time": 80.81,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 183,
+      "time": 81.248,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 184,
+      "time": 81.686,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 185,
+      "time": 82.124,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 186,
+      "time": 82.561,
+      "pos": 2,
+      "bpm": 137.0
+    },
+    {
+      "index": 187,
+      "time": 82.999,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 188,
+      "time": 83.437,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 189,
+      "time": 83.875,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 190,
+      "time": 84.313,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 191,
+      "time": 84.751,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 192,
+      "time": 85.189,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 193,
+      "time": 85.627,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 194,
+      "time": 86.065,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 195,
+      "time": 86.503,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 196,
+      "time": 86.941,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 197,
+      "time": 87.379,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 198,
+      "time": 87.817,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 199,
+      "time": 88.255,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 200,
+      "time": 88.693,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 201,
+      "time": 89.131,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 202,
+      "time": 89.569,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 203,
+      "time": 90.007,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 204,
+      "time": 90.445,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 205,
+      "time": 90.883,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 206,
+      "time": 91.321,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 207,
+      "time": 91.758,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 208,
+      "time": 92.196,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 209,
+      "time": 92.634,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 210,
+      "time": 93.072,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 211,
+      "time": 93.51,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 212,
+      "time": 93.948,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 213,
+      "time": 94.386,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 214,
+      "time": 94.824,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 215,
+      "time": 95.262,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 216,
+      "time": 95.7,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 217,
+      "time": 96.138,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 218,
+      "time": 96.576,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 219,
+      "time": 97.014,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 220,
+      "time": 97.452,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 221,
+      "time": 97.89,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 222,
+      "time": 98.328,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 223,
+      "time": 98.766,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 224,
+      "time": 99.204,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 225,
+      "time": 99.642,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 226,
+      "time": 100.08,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 227,
+      "time": 100.518,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 228,
+      "time": 100.955,
+      "pos": 4,
+      "bpm": 137.0
+    },
+    {
+      "index": 229,
+      "time": 101.393,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 230,
+      "time": 101.831,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 231,
+      "time": 102.269,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 232,
+      "time": 102.707,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 233,
+      "time": 103.145,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 234,
+      "time": 103.583,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 235,
+      "time": 104.021,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 236,
+      "time": 104.459,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 237,
+      "time": 104.897,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 238,
+      "time": 105.335,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 239,
+      "time": 105.773,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 240,
+      "time": 106.211,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 241,
+      "time": 106.649,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 242,
+      "time": 107.087,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 243,
+      "time": 107.525,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 244,
+      "time": 107.963,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 245,
+      "time": 108.401,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 246,
+      "time": 108.839,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 247,
+      "time": 109.277,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 248,
+      "time": 109.715,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 249,
+      "time": 110.152,
+      "pos": 1,
+      "bpm": 137.0
+    },
+    {
+      "index": 250,
+      "time": 110.59,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 251,
+      "time": 111.028,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 252,
+      "time": 111.466,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 253,
+      "time": 111.904,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 254,
+      "time": 112.342,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 255,
+      "time": 112.78,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 256,
+      "time": 113.218,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 257,
+      "time": 113.656,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 258,
+      "time": 114.094,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 259,
+      "time": 114.532,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 260,
+      "time": 114.97,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 261,
+      "time": 115.408,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 262,
+      "time": 115.846,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 263,
+      "time": 116.284,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 264,
+      "time": 116.722,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 265,
+      "time": 117.16,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 266,
+      "time": 117.598,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 267,
+      "time": 118.036,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 268,
+      "time": 118.474,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 269,
+      "time": 118.911,
+      "pos": 1,
+      "bpm": 137.0
+    },
+    {
+      "index": 270,
+      "time": 119.349,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 271,
+      "time": 119.787,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 272,
+      "time": 120.225,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 273,
+      "time": 120.663,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 274,
+      "time": 121.101,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 275,
+      "time": 121.539,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 276,
+      "time": 121.977,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 277,
+      "time": 122.415,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 278,
+      "time": 122.853,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 279,
+      "time": 123.291,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 280,
+      "time": 123.729,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 281,
+      "time": 124.167,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 282,
+      "time": 124.605,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 283,
+      "time": 125.043,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 284,
+      "time": 125.481,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 285,
+      "time": 125.919,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 286,
+      "time": 126.357,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 287,
+      "time": 126.795,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 288,
+      "time": 127.233,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 289,
+      "time": 127.671,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 290,
+      "time": 128.108,
+      "pos": 2,
+      "bpm": 137.0
+    },
+    {
+      "index": 291,
+      "time": 128.546,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 292,
+      "time": 128.984,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 293,
+      "time": 129.422,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 294,
+      "time": 129.86,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 295,
+      "time": 130.298,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 296,
+      "time": 130.736,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 297,
+      "time": 131.174,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 298,
+      "time": 131.612,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 299,
+      "time": 132.05,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 300,
+      "time": 132.488,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 301,
+      "time": 132.926,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 302,
+      "time": 133.364,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 303,
+      "time": 133.802,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 304,
+      "time": 134.24,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 305,
+      "time": 134.678,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 306,
+      "time": 135.116,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 307,
+      "time": 135.554,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 308,
+      "time": 135.992,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 309,
+      "time": 136.43,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 310,
+      "time": 136.868,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 311,
+      "time": 137.305,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 312,
+      "time": 137.743,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 313,
+      "time": 138.181,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 314,
+      "time": 138.619,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 315,
+      "time": 139.057,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 316,
+      "time": 139.495,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 317,
+      "time": 139.933,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 318,
+      "time": 140.371,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 319,
+      "time": 140.809,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 320,
+      "time": 141.247,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 321,
+      "time": 141.685,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 322,
+      "time": 142.123,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 323,
+      "time": 142.561,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 324,
+      "time": 142.999,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 325,
+      "time": 143.437,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 326,
+      "time": 143.875,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 327,
+      "time": 144.313,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 328,
+      "time": 144.751,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 329,
+      "time": 145.189,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 330,
+      "time": 145.627,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 331,
+      "time": 146.065,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 332,
+      "time": 146.502,
+      "pos": 4,
+      "bpm": 137.0
+    },
+    {
+      "index": 333,
+      "time": 146.94,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 334,
+      "time": 147.378,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 335,
+      "time": 147.816,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 336,
+      "time": 148.254,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 337,
+      "time": 148.692,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 338,
+      "time": 149.13,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 339,
+      "time": 149.568,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 340,
+      "time": 150.006,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 341,
+      "time": 150.444,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 342,
+      "time": 150.882,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 343,
+      "time": 151.32,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 344,
+      "time": 151.758,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 345,
+      "time": 152.196,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 346,
+      "time": 152.634,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 347,
+      "time": 153.072,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 348,
+      "time": 153.51,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 349,
+      "time": 153.948,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 350,
+      "time": 154.386,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 351,
+      "time": 154.824,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 352,
+      "time": 155.262,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 353,
+      "time": 155.699,
+      "pos": 1,
+      "bpm": 137.0
+    },
+    {
+      "index": 354,
+      "time": 156.137,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 355,
+      "time": 156.575,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 356,
+      "time": 157.013,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 357,
+      "time": 157.451,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 358,
+      "time": 157.889,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 359,
+      "time": 158.327,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 360,
+      "time": 158.765,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 361,
+      "time": 159.203,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 362,
+      "time": 159.641,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 363,
+      "time": 160.079,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 364,
+      "time": 160.517,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 365,
+      "time": 160.955,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 366,
+      "time": 161.393,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 367,
+      "time": 161.831,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 368,
+      "time": 162.269,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 369,
+      "time": 162.707,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 370,
+      "time": 163.145,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 371,
+      "time": 163.583,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 372,
+      "time": 164.021,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 373,
+      "time": 164.459,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 374,
+      "time": 164.896,
+      "pos": 2,
+      "bpm": 137.0
+    },
+    {
+      "index": 375,
+      "time": 165.334,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 376,
+      "time": 165.772,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 377,
+      "time": 166.21,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 378,
+      "time": 166.648,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 379,
+      "time": 167.086,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 380,
+      "time": 167.524,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 381,
+      "time": 167.962,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 382,
+      "time": 168.4,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 383,
+      "time": 168.838,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 384,
+      "time": 169.276,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 385,
+      "time": 169.714,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 386,
+      "time": 170.152,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 387,
+      "time": 170.59,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 388,
+      "time": 171.028,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 389,
+      "time": 171.466,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 390,
+      "time": 171.904,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 391,
+      "time": 172.342,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 392,
+      "time": 172.78,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 393,
+      "time": 173.218,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 394,
+      "time": 173.656,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 395,
+      "time": 174.093,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 396,
+      "time": 174.531,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 397,
+      "time": 174.969,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 398,
+      "time": 175.407,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 399,
+      "time": 175.845,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 400,
+      "time": 176.283,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 401,
+      "time": 176.721,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 402,
+      "time": 177.159,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 403,
+      "time": 177.597,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 404,
+      "time": 178.035,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 405,
+      "time": 178.473,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 406,
+      "time": 178.911,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 407,
+      "time": 179.349,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 408,
+      "time": 179.787,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 409,
+      "time": 180.225,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 410,
+      "time": 180.663,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 411,
+      "time": 181.101,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 412,
+      "time": 181.539,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 413,
+      "time": 181.977,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 414,
+      "time": 182.415,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 415,
+      "time": 182.852,
+      "pos": 3,
+      "bpm": 137.0
+    },
+    {
+      "index": 416,
+      "time": 183.29,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 417,
+      "time": 183.728,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 418,
+      "time": 184.166,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 419,
+      "time": 184.604,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 420,
+      "time": 185.042,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 421,
+      "time": 185.48,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 422,
+      "time": 185.918,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 423,
+      "time": 186.356,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 424,
+      "time": 186.794,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 425,
+      "time": 187.232,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 426,
+      "time": 187.67,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 427,
+      "time": 188.108,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 428,
+      "time": 188.546,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 429,
+      "time": 188.984,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 430,
+      "time": 189.422,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 431,
+      "time": 189.86,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 432,
+      "time": 190.298,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 433,
+      "time": 190.736,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 434,
+      "time": 191.174,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 435,
+      "time": 191.612,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 436,
+      "time": 192.049,
+      "pos": 4,
+      "bpm": 137.0
+    },
+    {
+      "index": 437,
+      "time": 192.487,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 438,
+      "time": 192.925,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 439,
+      "time": 193.363,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 440,
+      "time": 193.801,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 441,
+      "time": 194.239,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 442,
+      "time": 194.677,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 443,
+      "time": 195.115,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 444,
+      "time": 195.553,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 445,
+      "time": 195.991,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 446,
+      "time": 196.429,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 447,
+      "time": 196.867,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 448,
+      "time": 197.305,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 449,
+      "time": 197.743,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 450,
+      "time": 198.181,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 451,
+      "time": 198.619,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 452,
+      "time": 199.057,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 453,
+      "time": 199.495,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 454,
+      "time": 199.933,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 455,
+      "time": 200.371,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 456,
+      "time": 200.809,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 457,
+      "time": 201.246,
+      "pos": 1,
+      "bpm": 137.0
+    },
+    {
+      "index": 458,
+      "time": 201.684,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 459,
+      "time": 202.122,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 460,
+      "time": 202.56,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 461,
+      "time": 202.998,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 462,
+      "time": 203.436,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 463,
+      "time": 203.874,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 464,
+      "time": 204.312,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 465,
+      "time": 204.75,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 466,
+      "time": 205.188,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 467,
+      "time": 205.626,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 468,
+      "time": 206.064,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 469,
+      "time": 206.502,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 470,
+      "time": 206.94,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 471,
+      "time": 207.378,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 472,
+      "time": 207.816,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 473,
+      "time": 208.254,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 474,
+      "time": 208.692,
+      "pos": 2,
+      "bpm": 136.0
+    },
+    {
+      "index": 475,
+      "time": 209.13,
+      "pos": 3,
+      "bpm": 136.0
+    },
+    {
+      "index": 476,
+      "time": 209.568,
+      "pos": 4,
+      "bpm": 136.0
+    },
+    {
+      "index": 477,
+      "time": 210.006,
+      "pos": 1,
+      "bpm": 136.0
+    },
+    {
+      "index": 478,
+      "time": 210.443,
+      "pos": 2,
+      "bpm": 137.0
+    }
+  ],
+  "chords": [
+    {
+      "start": 0.0,
+      "end": 1.533,
+      "name": "N"
+    },
+    {
+      "start": 1.533,
+      "end": 2.428,
+      "name": "D"
+    },
+    {
+      "start": 2.428,
+      "end": 3.3,
+      "name": "A"
+    },
+    {
+      "start": 3.3,
+      "end": 4.167,
+      "name": "Bm"
+    },
+    {
+      "start": 4.167,
+      "end": 5.033,
+      "name": "F#m"
+    },
+    {
+      "start": 5.033,
+      "end": 5.92,
+      "name": "G"
+    },
+    {
+      "start": 5.92,
+      "end": 6.795,
+      "name": "A"
+    },
+    {
+      "start": 6.796,
+      "end": 7.671,
+      "name": "D"
+    },
+    {
+      "start": 7.672,
+      "end": 8.547,
+      "name": "A"
+    },
+    {
+      "start": 8.548,
+      "end": 9.423,
+      "name": "Bm"
+    },
+    {
+      "start": 9.423,
+      "end": 10.298,
+      "name": "F#m"
+    },
+    {
+      "start": 10.299,
+      "end": 11.174,
+      "name": "G"
+    },
+    {
+      "start": 11.175,
+      "end": 12.055,
+      "name": "D"
+    },
+    {
+      "start": 12.056,
+      "end": 12.933,
+      "name": "Em7"
+    },
+    {
+      "start": 12.933,
+      "end": 13.806,
+      "name": "F#m"
+    },
+    {
+      "start": 13.806,
+      "end": 15.55,
+      "name": "B"
+    },
+    {
+      "start": 15.55,
+      "end": 16.428,
+      "name": "D"
+    },
+    {
+      "start": 16.428,
+      "end": 17.306,
+      "name": "A"
+    },
+    {
+      "start": 17.306,
+      "end": 18.183,
+      "name": "Bm"
+    },
+    {
+      "start": 18.183,
+      "end": 19.056,
+      "name": "F#m"
+    },
+    {
+      "start": 19.056,
+      "end": 19.933,
+      "name": "G"
+    },
+    {
+      "start": 19.933,
+      "end": 20.806,
+      "name": "A"
+    },
+    {
+      "start": 20.806,
+      "end": 21.683,
+      "name": "D"
+    },
+    {
+      "start": 21.683,
+      "end": 22.562,
+      "name": "A"
+    },
+    {
+      "start": 22.562,
+      "end": 23.437,
+      "name": "Bm"
+    },
+    {
+      "start": 23.438,
+      "end": 24.313,
+      "name": "F#m"
+    },
+    {
+      "start": 24.314,
+      "end": 25.189,
+      "name": "G"
+    },
+    {
+      "start": 25.19,
+      "end": 26.066,
+      "name": "D"
+    },
+    {
+      "start": 26.067,
+      "end": 26.933,
+      "name": "Em7"
+    },
+    {
+      "start": 26.933,
+      "end": 27.817,
+      "name": "F#m7"
+    },
+    {
+      "start": 27.817,
+      "end": 29.566,
+      "name": "B/F#"
+    },
+    {
+      "start": 29.567,
+      "end": 31.317,
+      "name": "F#m"
+    },
+    {
+      "start": 31.317,
+      "end": 33.067,
+      "name": "G"
+    },
+    {
+      "start": 33.067,
+      "end": 34.822,
+      "name": "A"
+    },
+    {
+      "start": 34.822,
+      "end": 36.572,
+      "name": "Bm7"
+    },
+    {
+      "start": 36.572,
+      "end": 37.45,
+      "name": "F#m"
+    },
+    {
+      "start": 37.45,
+      "end": 38.328,
+      "name": "G"
+    },
+    {
+      "start": 38.328,
+      "end": 39.2,
+      "name": "A"
+    },
+    {
+      "start": 39.2,
+      "end": 40.078,
+      "name": "Bbaug"
+    },
+    {
+      "start": 40.078,
+      "end": 40.737,
+      "name": "Bm"
+    },
+    {
+      "start": 40.737,
+      "end": 41.393,
+      "name": "A"
+    },
+    {
+      "start": 41.394,
+      "end": 41.613,
+      "name": "G"
+    },
+    {
+      "start": 41.613,
+      "end": 43.582,
+      "name": "F#"
+    },
+    {
+      "start": 43.583,
+      "end": 44.46,
+      "name": "Bm"
+    },
+    {
+      "start": 44.46,
+      "end": 44.897,
+      "name": "A"
+    },
+    {
+      "start": 44.898,
+      "end": 45.336,
+      "name": "D"
+    },
+    {
+      "start": 45.336,
+      "end": 46.206,
+      "name": "G"
+    },
+    {
+      "start": 46.206,
+      "end": 47.087,
+      "name": "F#m"
+    },
+    {
+      "start": 47.087,
+      "end": 47.96,
+      "name": "Em7"
+    },
+    {
+      "start": 47.961,
+      "end": 48.839,
+      "name": "F#m"
+    },
+    {
+      "start": 48.839,
+      "end": 49.714,
+      "name": "G"
+    },
+    {
+      "start": 49.715,
+      "end": 50.59,
+      "name": "F#"
+    },
+    {
+      "start": 50.591,
+      "end": 51.468,
+      "name": "Bm"
+    },
+    {
+      "start": 51.468,
+      "end": 51.905,
+      "name": "Am"
+    },
+    {
+      "start": 51.906,
+      "end": 52.344,
+      "name": "D"
+    },
+    {
+      "start": 52.344,
+      "end": 53.213,
+      "name": "G"
+    },
+    {
+      "start": 53.214,
+      "end": 54.095,
+      "name": "F#m"
+    },
+    {
+      "start": 54.096,
+      "end": 54.966,
+      "name": "Em7"
+    },
+    {
+      "start": 54.967,
+      "end": 55.846,
+      "name": "D"
+    },
+    {
+      "start": 55.846,
+      "end": 56.721,
+      "name": "G"
+    },
+    {
+      "start": 56.722,
+      "end": 57.597,
+      "name": "A"
+    },
+    {
+      "start": 57.598,
+      "end": 61.101,
+      "name": "B"
+    },
+    {
+      "start": 61.102,
+      "end": 64.605,
+      "name": "N"
+    },
+    {
+      "start": 64.605,
+      "end": 65.483,
+      "name": "D"
+    },
+    {
+      "start": 65.483,
+      "end": 66.361,
+      "name": "A"
+    },
+    {
+      "start": 66.361,
+      "end": 67.237,
+      "name": "Bm"
+    },
+    {
+      "start": 67.238,
+      "end": 68.111,
+      "name": "F#m"
+    },
+    {
+      "start": 68.111,
+      "end": 68.987,
+      "name": "G"
+    },
+    {
+      "start": 68.988,
+      "end": 69.861,
+      "name": "A"
+    },
+    {
+      "start": 69.861,
+      "end": 70.737,
+      "name": "D"
+    },
+    {
+      "start": 70.738,
+      "end": 71.617,
+      "name": "A"
+    },
+    {
+      "start": 71.618,
+      "end": 72.493,
+      "name": "Bm"
+    },
+    {
+      "start": 72.494,
+      "end": 73.369,
+      "name": "F#m"
+    },
+    {
+      "start": 73.37,
+      "end": 74.245,
+      "name": "G"
+    },
+    {
+      "start": 74.246,
+      "end": 75.122,
+      "name": "D"
+    },
+    {
+      "start": 75.122,
+      "end": 75.988,
+      "name": "Em7"
+    },
+    {
+      "start": 75.988,
+      "end": 76.872,
+      "name": "F#m7"
+    },
+    {
+      "start": 76.873,
+      "end": 78.619,
+      "name": "B/F#"
+    },
+    {
+      "start": 78.62,
+      "end": 80.37,
+      "name": "F#m"
+    },
+    {
+      "start": 80.37,
+      "end": 82.12,
+      "name": "G"
+    },
+    {
+      "start": 82.12,
+      "end": 83.874,
+      "name": "A"
+    },
+    {
+      "start": 83.875,
+      "end": 85.625,
+      "name": "Bm7"
+    },
+    {
+      "start": 85.625,
+      "end": 86.503,
+      "name": "F#m"
+    },
+    {
+      "start": 86.503,
+      "end": 87.381,
+      "name": "G"
+    },
+    {
+      "start": 87.381,
+      "end": 88.253,
+      "name": "A"
+    },
+    {
+      "start": 88.253,
+      "end": 89.131,
+      "name": "Bbaug"
+    },
+    {
+      "start": 89.131,
+      "end": 89.79,
+      "name": "Bm"
+    },
+    {
+      "start": 89.79,
+      "end": 90.446,
+      "name": "A"
+    },
+    {
+      "start": 90.447,
+      "end": 90.665,
+      "name": "G"
+    },
+    {
+      "start": 90.666,
+      "end": 92.634,
+      "name": "F#"
+    },
+    {
+      "start": 92.634,
+      "end": 93.511,
+      "name": "Bm"
+    },
+    {
+      "start": 93.511,
+      "end": 93.948,
+      "name": "A"
+    },
+    {
+      "start": 93.949,
+      "end": 94.387,
+      "name": "D"
+    },
+    {
+      "start": 94.387,
+      "end": 95.257,
+      "name": "G"
+    },
+    {
+      "start": 95.257,
+      "end": 96.138,
+      "name": "F#m"
+    },
+    {
+      "start": 96.139,
+      "end": 97.012,
+      "name": "Em7"
+    },
+    {
+      "start": 97.012,
+      "end": 97.89,
+      "name": "F#m"
+    },
+    {
+      "start": 97.891,
+      "end": 98.766,
+      "name": "G"
+    },
+    {
+      "start": 98.767,
+      "end": 99.642,
+      "name": "F#"
+    },
+    {
+      "start": 99.643,
+      "end": 100.52,
+      "name": "Bm"
+    },
+    {
+      "start": 100.52,
+      "end": 100.957,
+      "name": "Am"
+    },
+    {
+      "start": 100.958,
+      "end": 101.395,
+      "name": "D"
+    },
+    {
+      "start": 101.396,
+      "end": 102.266,
+      "name": "G"
+    },
+    {
+      "start": 102.266,
+      "end": 103.147,
+      "name": "F#m"
+    },
+    {
+      "start": 103.148,
+      "end": 104.018,
+      "name": "Em7"
+    },
+    {
+      "start": 104.018,
+      "end": 104.897,
+      "name": "D"
+    },
+    {
+      "start": 104.898,
+      "end": 105.773,
+      "name": "G"
+    },
+    {
+      "start": 105.774,
+      "end": 106.649,
+      "name": "A"
+    },
+    {
+      "start": 106.65,
+      "end": 110.153,
+      "name": "Bm"
+    },
+    {
+      "start": 110.154,
+      "end": 111.899,
+      "name": "Abdim"
+    },
+    {
+      "start": 111.9,
+      "end": 113.65,
+      "name": "G"
+    },
+    {
+      "start": 113.65,
+      "end": 115.4,
+      "name": "F#m"
+    },
+    {
+      "start": 115.4,
+      "end": 117.161,
+      "name": "F"
+    },
+    {
+      "start": 117.161,
+      "end": 118.036,
+      "name": "Em7"
+    },
+    {
+      "start": 118.036,
+      "end": 118.911,
+      "name": "A/E"
+    },
+    {
+      "start": 118.911,
+      "end": 119.783,
+      "name": "F#m"
+    },
+    {
+      "start": 119.783,
+      "end": 120.661,
+      "name": "GM7"
+    },
+    {
+      "start": 120.661,
+      "end": 124.167,
+      "name": "F#"
+    },
+    {
+      "start": 124.167,
+      "end": 125.039,
+      "name": "Bm"
+    },
+    {
+      "start": 125.039,
+      "end": 125.917,
+      "name": "Bbaug"
+    },
+    {
+      "start": 125.917,
+      "end": 126.794,
+      "name": "D/A"
+    },
+    {
+      "start": 126.794,
+      "end": 127.667,
+      "name": "Abdim7"
+    },
+    {
+      "start": 127.667,
+      "end": 128.544,
+      "name": "D"
+    },
+    {
+      "start": 128.544,
+      "end": 129.421,
+      "name": "F#"
+    },
+    {
+      "start": 129.422,
+      "end": 130.3,
+      "name": "F"
+    },
+    {
+      "start": 130.3,
+      "end": 131.171,
+      "name": "F#"
+    },
+    {
+      "start": 131.172,
+      "end": 132.05,
+      "name": "Bm"
+    },
+    {
+      "start": 132.05,
+      "end": 132.928,
+      "name": "Bbaug"
+    },
+    {
+      "start": 132.928,
+      "end": 133.8,
+      "name": "A"
+    },
+    {
+      "start": 133.8,
+      "end": 134.678,
+      "name": "Abdim"
+    },
+    {
+      "start": 134.678,
+      "end": 135.556,
+      "name": "GM7"
+    },
+    {
+      "start": 135.556,
+      "end": 136.433,
+      "name": "A6"
+    },
+    {
+      "start": 136.433,
+      "end": 138.183,
+      "name": "Bm"
+    },
+    {
+      "start": 138.183,
+      "end": 141.683,
+      "name": "CM7"
+    },
+    {
+      "start": 141.683,
+      "end": 145.178,
+      "name": "Bm"
+    },
+    {
+      "start": 145.178,
+      "end": 146.883,
+      "name": "C"
+    },
+    {
+      "start": 146.883,
+      "end": 148.683,
+      "name": "C6"
+    },
+    {
+      "start": 148.683,
+      "end": 150.444,
+      "name": "C#m"
+    },
+    {
+      "start": 150.444,
+      "end": 153.95,
+      "name": "F#"
+    },
+    {
+      "start": 153.95,
+      "end": 154.817,
+      "name": "Bm"
+    },
+    {
+      "start": 154.817,
+      "end": 155.683,
+      "name": "D/A"
+    },
+    {
+      "start": 155.683,
+      "end": 156.572,
+      "name": "GM7"
+    },
+    {
+      "start": 156.572,
+      "end": 160.083,
+      "name": "F#m"
+    },
+    {
+      "start": 160.083,
+      "end": 160.961,
+      "name": "F#"
+    },
+    {
+      "start": 160.961,
+      "end": 161.833,
+      "name": "Bm"
+    },
+    {
+      "start": 161.833,
+      "end": 163.583,
+      "name": "D/A"
+    },
+    {
+      "start": 163.583,
+      "end": 165.333,
+      "name": "D/F#"
+    },
+    {
+      "start": 165.333,
+      "end": 168.4,
+      "name": "DM7"
+    },
+    {
+      "start": 168.4,
+      "end": 169.717,
+      "name": "E/D"
+    },
+    {
+      "start": 169.717,
+      "end": 171.467,
+      "name": "Ab"
+    },
+    {
+      "start": 171.467,
+      "end": 172.344,
+      "name": "C#m7"
+    },
+    {
+      "start": 172.344,
+      "end": 181.978,
+      "name": "C#m"
+    },
+    {
+      "start": 181.978,
+      "end": 182.85,
+      "name": "F#"
+    },
+    {
+      "start": 182.85,
+      "end": 184.606,
+      "name": "E"
+    },
+    {
+      "start": 184.606,
+      "end": 186.35,
+      "name": "Abm"
+    },
+    {
+      "start": 186.35,
+      "end": 189.861,
+      "name": "C#"
+    },
+    {
+      "start": 189.861,
+      "end": 192.489,
+      "name": "AM7"
+    },
+    {
+      "start": 192.489,
+      "end": 193.367,
+      "name": "B/F#"
+    },
+    {
+      "start": 193.367,
+      "end": 194.239,
+      "name": "Abm"
+    },
+    {
+      "start": 194.239,
+      "end": 195.117,
+      "name": "A"
+    },
+    {
+      "start": 195.117,
+      "end": 195.989,
+      "name": "Ab7"
+    },
+    {
+      "start": 195.989,
+      "end": 196.867,
+      "name": "C#m"
+    },
+    {
+      "start": 196.867,
+      "end": 199.056,
+      "name": "E"
+    },
+    {
+      "start": 199.056,
+      "end": 200.367,
+      "name": "F#"
+    },
+    {
+      "start": 200.367,
+      "end": 201.244,
+      "name": "EM7"
+    },
+    {
+      "start": 201.244,
+      "end": 202.122,
+      "name": "AM7"
+    },
+    {
+      "start": 202.122,
+      "end": 203.0,
+      "name": "Abm"
+    },
+    {
+      "start": 203.0,
+      "end": 206.067,
+      "name": "C#"
+    },
+    {
+      "start": 206.067,
+      "end": 210.406,
+      "name": "B/C#"
+    },
+    {
+      "start": 210.406,
+      "end": 217.385,
+      "name": "N"
+    }
+  ],
+  "choruses": [
+    {
+      "start": 42.7,
+      "end": 61.09
+    },
+    {
+      "start": 91.75,
+      "end": 110.14
+    },
+    {
+      "start": 170.58,
+      "end": 188.97
+    }
+  ]
+}
